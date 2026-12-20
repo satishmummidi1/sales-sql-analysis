@@ -1,0 +1,1251 @@
+customer_id,customer_name,customer_segment,region,state,city
+C2775,Krishna Patel,New,East,Bihar,Patna
+C2742,Sneha Naidu,Returning,East,Bihar,Patna
+C2884,Reyansh Bose,New,North,Haryana,Faridabad
+C2056,Aarav Bose,New,North,Delhi,New Delhi
+C2900,Ananya Bose,New,South,Andhra Pradesh,Guntur
+C3212,Divya Rao,Returning,East,Bihar,Patna
+C2110,Arjun Verma,Returning,South,Kerala,Thiruvananthapuram
+C2928,Kiara Patel,New,South,Telangana,Hyderabad
+C2887,Karthik Patel,New,East,West Bengal,Kolkata
+C3218,Vihaan Verma,New,South,Andhra Pradesh,Visakhapatnam
+C2912,Aditya Choudhary,New,South,Kerala,Kochi
+C2433,Riya Menon,New,North,Delhi,New Delhi
+C2554,Pooja Reddy,New,North,Delhi,New Delhi
+C2022,Sai Das,Returning,West,Gujarat,Surat
+C3281,Navya Mishra,Returning,North,Uttar Pradesh,Kanpur
+C2311,Rohan Choudhary,Returning,West,Maharashtra,Pune
+C3106,Rahul Kumar,Returning,East,Odisha,Bhubaneswar
+C2036,Navya Sharma,Returning,North,Punjab,Ludhiana
+C2609,Sneha Nair,Returning,South,Karnataka,Mysuru
+C3018,Kiara Nair,Returning,South,Andhra Pradesh,Guntur
+C3083,Myra Mishra,Returning,East,Bihar,Patna
+C2604,Reyansh Choudhary,Returning,North,Delhi,New Delhi
+C2436,Aditya Joshi,New,North,Punjab,Ludhiana
+C2729,Ananya Reddy,Returning,East,Bihar,Patna
+C2883,Kiara Rao,Returning,East,West Bengal,Kolkata
+C3066,Karthik Mishra,Returning,East,West Bengal,Kolkata
+C2706,Navya Menon,Returning,East,Odisha,Bhubaneswar
+C3192,Sai Rao,Returning,West,Maharashtra,Nagpur
+C3069,Vihaan Reddy,Returning,West,Maharashtra,Mumbai
+C3086,Kiara Verma,Returning,South,Kerala,Thiruvananthapuram
+C2180,Aditya Pillai,New,South,Tamil Nadu,Coimbatore
+C2945,Priya Joshi,New,East,West Bengal,Howrah
+C2104,Vivaan Sharma,New,West,Maharashtra,Mumbai
+C3092,Navya Mishra,Returning,North,Uttar Pradesh,Lucknow
+C3250,Rohan Joshi,New,North,Delhi,New Delhi
+C2417,Neha Bose,Returning,West,Rajasthan,Udaipur
+C3290,Divya Agarwal,Returning,West,Gujarat,Ahmedabad
+C3004,Anika Verma,Returning,North,Punjab,Amritsar
+C3006,Suresh Das,Returning,North,Delhi,New Delhi
+C2508,Aarav Chatterjee,Returning,West,Maharashtra,Mumbai
+C3360,Myra Agarwal,Returning,South,Telangana,Hyderabad
+C2548,Manoj Agarwal,Returning,South,Telangana,Warangal
+C2530,Aditya Pillai,New,North,Uttar Pradesh,Lucknow
+C3057,Arjun Naidu,Returning,North,Haryana,Gurugram
+C2630,Ananya Iyer,Returning,West,Rajasthan,Udaipur
+C2973,Saanvi Reddy,Returning,East,Bihar,Patna
+C2473,Anika Agarwal,New,East,Odisha,Bhubaneswar
+C2521,Ananya Kumar,New,North,Delhi,New Delhi
+C3108,Priya Mishra,Returning,North,Uttar Pradesh,Kanpur
+C2569,Rohan Iyer,Returning,South,Tamil Nadu,Coimbatore
+C2396,Suresh Pillai,New,East,Odisha,Bhubaneswar
+C2823,Karthik Reddy,Returning,East,Odisha,Bhubaneswar
+C2962,Vivaan Mishra,Returning,East,Odisha,Bhubaneswar
+C3184,Krishna Choudhary,New,South,Kerala,Kochi
+C2869,Ira Verma,New,East,Odisha,Bhubaneswar
+C2909,Manoj Iyer,New,West,Rajasthan,Udaipur
+C2760,Navya Agarwal,New,West,Gujarat,Ahmedabad
+C2801,Rahul Naidu,New,East,Odisha,Bhubaneswar
+C2079,Vivaan Bose,Returning,North,Haryana,Gurugram
+C2931,Rahul Nair,New,South,Karnataka,Mysuru
+C2058,Pooja Verma,Returning,South,Karnataka,Bengaluru
+C2485,Suresh Singh,Returning,South,Andhra Pradesh,Guntur
+C2350,Vivaan Verma,New,South,Kerala,Thiruvananthapuram
+C2498,Pooja Nair,New,East,West Bengal,Howrah
+C3399,Sai Singh,Returning,East,Bihar,Patna
+C2167,Pooja Nair,Returning,North,Haryana,Gurugram
+C2780,Manoj Reddy,Returning,South,Kerala,Kochi
+C2053,Pooja Kumar,New,West,Gujarat,Surat
+C2570,Manoj Gupta,New,West,Maharashtra,Nagpur
+C2172,Aarav Choudhary,New,South,Kerala,Thiruvananthapuram
+C3038,Navya Kumar,New,South,Tamil Nadu,Coimbatore
+C2164,Aditya Kumar,New,South,Karnataka,Mysuru
+C2015,Riya Patel,Returning,North,Haryana,Gurugram
+C3023,Priya Agarwal,Returning,East,West Bengal,Kolkata
+C2911,Ramesh Kumar,Returning,South,Tamil Nadu,Coimbatore
+C2152,Krishna Nair,Returning,North,Punjab,Ludhiana
+C2482,Sneha Kumar,Returning,East,West Bengal,Howrah
+C2234,Sai Verma,New,South,Kerala,Thiruvananthapuram
+C2181,Sai Verma,Returning,South,Kerala,Thiruvananthapuram
+C3141,Ira Sharma,New,South,Karnataka,Mysuru
+C2203,Aadhya Iyer,Returning,North,Haryana,Faridabad
+C2437,Anika Joshi,New,South,Karnataka,Mysuru
+C3202,Aadhya Rao,New,North,Delhi,New Delhi
+C2365,Karthik Gupta,Returning,West,Maharashtra,Mumbai
+C3079,Aadhya Reddy,New,South,Kerala,Thiruvananthapuram
+C2732,Suresh Reddy,New,South,Karnataka,Bengaluru
+C2744,Riya Gupta,Returning,North,Haryana,Gurugram
+C2537,Ishaan Verma,Returning,South,Telangana,Warangal
+C2017,Aditya Gupta,New,East,Odisha,Bhubaneswar
+C2067,Vivaan Menon,New,North,Haryana,Faridabad
+C3104,Riya Bose,Returning,North,Uttar Pradesh,Lucknow
+C2010,Vihaan Reddy,New,West,Gujarat,Ahmedabad
+C3321,Priya Reddy,Returning,South,Karnataka,Bengaluru
+C2600,Suresh Rao,Returning,West,Gujarat,Ahmedabad
+C3251,Priya Das,Returning,West,Maharashtra,Pune
+C2613,Ananya Chatterjee,Returning,West,Maharashtra,Mumbai
+C3087,Kiara Singh,Returning,South,Karnataka,Mysuru
+C3163,Neha Naidu,New,North,Punjab,Ludhiana
+C2698,Aadhya Iyer,Returning,East,West Bengal,Kolkata
+C2471,Reyansh Gupta,Returning,South,Tamil Nadu,Chennai
+C3054,Pooja Bose,New,West,Gujarat,Ahmedabad
+C2864,Diya Nair,Returning,North,Delhi,New Delhi
+C3112,Ramesh Naidu,New,North,Haryana,Gurugram
+C2968,Sai Verma,New,North,Delhi,New Delhi
+C3120,Aditya Patel,New,West,Rajasthan,Jaipur
+C3193,Priya Verma,Returning,West,Gujarat,Surat
+C2662,Ananya Iyer,Returning,North,Haryana,Faridabad
+C3178,Arjun Chatterjee,Returning,West,Gujarat,Surat
+C3375,Neha Nair,Returning,North,Haryana,Faridabad
+C2183,Ananya Menon,Returning,South,Kerala,Thiruvananthapuram
+C2095,Sai Das,Returning,East,Odisha,Bhubaneswar
+C3099,Ananya Reddy,Returning,South,Telangana,Warangal
+C2041,Anika Rao,Returning,East,Odisha,Bhubaneswar
+C2189,Krishna Nair,New,West,Rajasthan,Jaipur
+C2645,Riya Gupta,New,South,Karnataka,Bengaluru
+C3237,Neha Menon,New,South,Tamil Nadu,Chennai
+C3033,Diya Iyer,New,South,Tamil Nadu,Chennai
+C3388,Anika Nair,New,West,Rajasthan,Jaipur
+C2231,Pooja Nair,New,North,Punjab,Amritsar
+C3067,Sai Das,Returning,South,Telangana,Hyderabad
+C2651,Sneha Kumar,New,West,Maharashtra,Pune
+C3047,Riya Rao,New,West,Maharashtra,Pune
+C2803,Sneha Reddy,Returning,North,Haryana,Gurugram
+C3042,Reyansh Nair,New,West,Maharashtra,Nagpur
+C3297,Sneha Patel,Returning,South,Kerala,Thiruvananthapuram
+C2235,Vihaan Reddy,Returning,West,Gujarat,Surat
+C2895,Karthik Gupta,Returning,East,West Bengal,Howrah
+C3173,Suresh Iyer,New,East,West Bengal,Kolkata
+C3320,Sai Agarwal,New,North,Delhi,New Delhi
+C2447,Kiara Das,Returning,South,Andhra Pradesh,Visakhapatnam
+C3335,Ira Reddy,Returning,South,Kerala,Thiruvananthapuram
+C3382,Karthik Singh,Returning,North,Uttar Pradesh,Kanpur
+C2940,Diya Agarwal,Returning,North,Punjab,Ludhiana
+C2707,Krishna Das,Returning,West,Maharashtra,Mumbai
+C2151,Pooja Menon,Returning,West,Rajasthan,Udaipur
+C3376,Diya Verma,Returning,South,Karnataka,Mysuru
+C3315,Saanvi Singh,New,North,Delhi,New Delhi
+C2459,Neha Chatterjee,Returning,South,Andhra Pradesh,Guntur
+C2512,Saanvi Choudhary,New,South,Kerala,Kochi
+C2334,Ananya Pillai,New,South,Tamil Nadu,Chennai
+C3090,Sneha Bose,Returning,South,Karnataka,Bengaluru
+C2923,Arjun Menon,Returning,East,West Bengal,Kolkata
+C2029,Divya Agarwal,Returning,North,Delhi,New Delhi
+C2717,Ramesh Nair,New,North,Punjab,Ludhiana
+C2187,Sneha Sharma,Returning,South,Karnataka,Bengaluru
+C2649,Aarav Agarwal,Returning,East,Bihar,Patna
+C3226,Pooja Verma,Returning,East,Odisha,Bhubaneswar
+C2505,Vihaan Mishra,Returning,North,Uttar Pradesh,Kanpur
+C2724,Saanvi Iyer,New,East,West Bengal,Howrah
+C3308,Aadhya Agarwal,Returning,North,Delhi,New Delhi
+C2910,Aarav Pillai,New,South,Karnataka,Bengaluru
+C2259,Ramesh Pillai,Returning,North,Haryana,Faridabad
+C3064,Sai Pillai,Returning,West,Rajasthan,Udaipur
+C2673,Pooja Gupta,Returning,South,Andhra Pradesh,Guntur
+C3107,Ramesh Pillai,Returning,South,Kerala,Thiruvananthapuram
+C2648,Pooja Mishra,Returning,South,Telangana,Hyderabad
+C2378,Suresh Menon,New,West,Gujarat,Ahmedabad
+C2307,Krishna Reddy,New,West,Gujarat,Ahmedabad
+C2088,Krishna Singh,New,West,Gujarat,Ahmedabad
+C2329,Ira Choudhary,New,South,Karnataka,Bengaluru
+C3348,Rohan Reddy,Returning,South,Kerala,Kochi
+C2139,Neha Iyer,Returning,North,Uttar Pradesh,Kanpur
+C3235,Neha Naidu,New,North,Delhi,New Delhi
+C3157,Riya Bose,New,East,Odisha,Bhubaneswar
+C3322,Suresh Pillai,Returning,East,Odisha,Bhubaneswar
+C2689,Aditya Joshi,Returning,West,Rajasthan,Jaipur
+C2922,Vihaan Naidu,Returning,West,Maharashtra,Pune
+C2122,Karthik Gupta,New,South,Karnataka,Bengaluru
+C3165,Aadhya Naidu,Returning,West,Maharashtra,Pune
+C2453,Vivaan Das,New,South,Telangana,Warangal
+C3293,Rahul Naidu,Returning,North,Delhi,New Delhi
+C2340,Arjun Gupta,New,East,Odisha,Bhubaneswar
+C3149,Ananya Singh,Returning,North,Punjab,Amritsar
+C2185,Divya Agarwal,Returning,South,Andhra Pradesh,Vijayawada
+C2606,Sneha Agarwal,Returning,South,Kerala,Kochi
+C2858,Ira Menon,New,North,Uttar Pradesh,Noida
+C3140,Myra Nair,Returning,North,Punjab,Ludhiana
+C2876,Sai Das,Returning,North,Uttar Pradesh,Kanpur
+C2414,Myra Chatterjee,Returning,West,Rajasthan,Udaipur
+C2258,Kiara Reddy,Returning,North,Uttar Pradesh,Lucknow
+C2581,Priya Kumar,New,West,Rajasthan,Jaipur
+C2738,Sneha Kumar,New,West,Gujarat,Surat
+C2891,Suresh Joshi,New,East,Bihar,Patna
+C2901,Aditya Das,Returning,North,Punjab,Amritsar
+C2992,Ishaan Naidu,New,East,Bihar,Patna
+C2534,Aadhya Iyer,New,North,Haryana,Faridabad
+C2789,Diya Agarwal,New,West,Gujarat,Surat
+C2075,Ramesh Verma,Returning,South,Tamil Nadu,Coimbatore
+C2267,Neha Rao,New,East,Odisha,Bhubaneswar
+C3341,Vihaan Verma,Returning,South,Andhra Pradesh,Guntur
+C2434,Saanvi Kumar,Returning,North,Haryana,Faridabad
+C2229,Pooja Agarwal,New,South,Tamil Nadu,Coimbatore
+C2285,Myra Gupta,Returning,West,Rajasthan,Jaipur
+C2590,Kiara Gupta,Returning,South,Tamil Nadu,Chennai
+C2374,Anika Bose,Returning,South,Telangana,Warangal
+C3344,Reyansh Pillai,New,East,Bihar,Patna
+C2236,Aditya Bose,Returning,North,Punjab,Ludhiana
+C2043,Arjun Choudhary,New,East,West Bengal,Kolkata
+C2091,Ira Bose,Returning,South,Telangana,Hyderabad
+C2927,Manoj Pillai,New,North,Uttar Pradesh,Kanpur
+C2279,Priya Chatterjee,Returning,East,West Bengal,Kolkata
+C2705,Rohan Das,Returning,North,Punjab,Amritsar
+C3199,Pooja Nair,Returning,South,Karnataka,Bengaluru
+C2410,Sneha Bose,Returning,North,Uttar Pradesh,Lucknow
+C2070,Aadhya Iyer,Returning,South,Kerala,Thiruvananthapuram
+C2494,Saanvi Reddy,New,West,Maharashtra,Mumbai
+C2655,Manoj Verma,Returning,East,Odisha,Bhubaneswar
+C3247,Vihaan Menon,New,West,Gujarat,Ahmedabad
+C2317,Kiara Singh,Returning,North,Punjab,Ludhiana
+C2585,Ananya Chatterjee,Returning,South,Tamil Nadu,Coimbatore
+C3223,Kiara Singh,Returning,East,Odisha,Bhubaneswar
+C2266,Diya Pillai,New,West,Maharashtra,Pune
+C2866,Aadhya Iyer,Returning,West,Rajasthan,Jaipur
+C2135,Divya Kumar,New,North,Delhi,New Delhi
+C2166,Arjun Nair,Returning,South,Karnataka,Mysuru
+C2514,Divya Rao,Returning,East,West Bengal,Howrah
+C2272,Suresh Joshi,New,East,Odisha,Bhubaneswar
+C2034,Ira Reddy,Returning,West,Gujarat,Surat
+C2326,Saanvi Singh,Returning,South,Andhra Pradesh,Guntur
+C3133,Sai Mishra,Returning,North,Uttar Pradesh,Kanpur
+C2132,Manoj Agarwal,New,North,Punjab,Ludhiana
+C2443,Suresh Naidu,Returning,South,Tamil Nadu,Coimbatore
+C3380,Manoj Das,Returning,East,Bihar,Patna
+C2814,Aadhya Chatterjee,New,South,Tamil Nadu,Coimbatore
+C3333,Pooja Reddy,New,West,Maharashtra,Nagpur
+C2467,Karthik Nair,New,North,Punjab,Ludhiana
+C2797,Vihaan Nair,New,South,Telangana,Hyderabad
+C3081,Sai Kumar,New,South,Telangana,Warangal
+C3114,Ramesh Choudhary,Returning,South,Andhra Pradesh,Vijayawada
+C2441,Sai Mishra,Returning,West,Rajasthan,Udaipur
+C3060,Kiara Sharma,New,South,Kerala,Kochi
+C3377,Krishna Reddy,New,South,Kerala,Thiruvananthapuram
+C2089,Neha Kumar,New,West,Rajasthan,Udaipur
+C2117,Divya Naidu,New,East,West Bengal,Howrah
+C2370,Riya Naidu,Returning,South,Andhra Pradesh,Visakhapatnam
+C2020,Neha Singh,Returning,North,Haryana,Gurugram
+C2700,Kiara Menon,Returning,West,Gujarat,Ahmedabad
+C2211,Rahul Singh,New,West,Maharashtra,Pune
+C2542,Riya Verma,New,North,Uttar Pradesh,Lucknow
+C2898,Aditya Reddy,Returning,West,Gujarat,Surat
+C3292,Manoj Menon,Returning,West,Gujarat,Surat
+C2432,Suresh Rao,Returning,South,Karnataka,Mysuru
+C2475,Ira Menon,Returning,South,Tamil Nadu,Chennai
+C2026,Aditya Patel,Returning,East,Bihar,Patna
+C2710,Krishna Patel,Returning,South,Telangana,Hyderabad
+C3243,Saanvi Gupta,Returning,South,Telangana,Warangal
+C2999,Kiara Singh,New,East,Odisha,Bhubaneswar
+C2532,Aditya Naidu,Returning,North,Punjab,Amritsar
+C2506,Aarav Joshi,Returning,North,Uttar Pradesh,Lucknow
+C2233,Myra Mishra,Returning,West,Rajasthan,Udaipur
+C2129,Divya Naidu,New,West,Gujarat,Ahmedabad
+C2669,Manoj Gupta,New,South,Andhra Pradesh,Vijayawada
+C2888,Riya Choudhary,New,North,Delhi,New Delhi
+C3097,Aadhya Reddy,Returning,North,Punjab,Amritsar
+C2479,Sneha Das,Returning,South,Karnataka,Bengaluru
+C2816,Myra Naidu,Returning,South,Tamil Nadu,Coimbatore
+C3216,Suresh Kumar,Returning,West,Maharashtra,Nagpur
+C3021,Vivaan Reddy,Returning,South,Kerala,Thiruvananthapuram
+C2877,Sneha Mishra,Returning,North,Delhi,New Delhi
+C2159,Ramesh Joshi,New,West,Gujarat,Surat
+C3392,Neha Gupta,Returning,West,Gujarat,Surat
+C2574,Aditya Joshi,New,North,Punjab,Ludhiana
+C3342,Ira Menon,New,North,Delhi,New Delhi
+C3257,Aarav Naidu,New,West,Maharashtra,Nagpur
+C3271,Vihaan Menon,New,North,Punjab,Amritsar
+C2120,Suresh Mishra,Returning,South,Karnataka,Bengaluru
+C2726,Rahul Das,New,East,Bihar,Patna
+C2951,Vivaan Gupta,Returning,South,Telangana,Warangal
+C2620,Ishaan Bose,Returning,North,Uttar Pradesh,Lucknow
+C2946,Aadhya Menon,Returning,South,Telangana,Hyderabad
+C2050,Arjun Mishra,Returning,North,Delhi,New Delhi
+C2632,Ira Mishra,Returning,South,Karnataka,Bengaluru
+C2551,Reyansh Rao,Returning,South,Tamil Nadu,Chennai
+C2481,Diya Bose,New,West,Rajasthan,Udaipur
+C2155,Vivaan Agarwal,Returning,South,Karnataka,Bengaluru
+C2319,Neha Agarwal,Returning,South,Tamil Nadu,Chennai
+C2158,Sneha Das,Returning,North,Uttar Pradesh,Kanpur
+C2520,Rahul Patel,New,East,Bihar,Patna
+C2321,Priya Pillai,New,North,Haryana,Faridabad
+C2264,Manoj Singh,New,South,Tamil Nadu,Coimbatore
+C3211,Arjun Reddy,Returning,East,West Bengal,Kolkata
+C2052,Reyansh Agarwal,New,East,West Bengal,Kolkata
+C3334,Vihaan Kumar,Returning,East,West Bengal,Howrah
+C2541,Sneha Choudhary,Returning,West,Maharashtra,Pune
+C3189,Diya Patel,Returning,South,Tamil Nadu,Coimbatore
+C2516,Ananya Iyer,Returning,East,Odisha,Bhubaneswar
+C2249,Pooja Das,Returning,South,Telangana,Hyderabad
+C3369,Krishna Bose,Returning,North,Haryana,Faridabad
+C2708,Ishaan Patel,New,East,Bihar,Patna
+C2867,Navya Iyer,Returning,West,Rajasthan,Udaipur
+C2932,Priya Reddy,Returning,South,Karnataka,Mysuru
+C2715,Karthik Bose,New,West,Maharashtra,Nagpur
+C3390,Reyansh Nair,New,South,Tamil Nadu,Chennai
+C2160,Ramesh Iyer,New,North,Haryana,Faridabad
+C2308,Sneha Rao,Returning,West,Rajasthan,Jaipur
+C2383,Saanvi Chatterjee,Returning,North,Delhi,New Delhi
+C2553,Aditya Naidu,New,North,Punjab,Amritsar
+C2618,Neha Rao,Returning,West,Gujarat,Surat
+C2170,Reyansh Pillai,New,West,Gujarat,Ahmedabad
+C2536,Suresh Choudhary,New,North,Uttar Pradesh,Noida
+C2733,Myra Patel,Returning,East,Odisha,Bhubaneswar
+C2644,Arjun Rao,New,North,Uttar Pradesh,Kanpur
+C2842,Anika Mishra,New,West,Maharashtra,Pune
+C2602,Sneha Menon,New,West,Maharashtra,Mumbai
+C2591,Vivaan Kumar,Returning,West,Gujarat,Surat
+C2228,Diya Iyer,New,South,Kerala,Kochi
+C3284,Anika Rao,Returning,South,Andhra Pradesh,Vijayawada
+C2154,Krishna Iyer,Returning,East,West Bengal,Howrah
+C2402,Rahul Pillai,New,East,Odisha,Bhubaneswar
+C2054,Kiara Joshi,Returning,West,Rajasthan,Jaipur
+C2907,Ramesh Verma,Returning,South,Andhra Pradesh,Visakhapatnam
+C3025,Diya Bose,Returning,North,Delhi,New Delhi
+C3307,Sai Joshi,Returning,South,Telangana,Hyderabad
+C2788,Ishaan Das,New,West,Rajasthan,Jaipur
+C2578,Aditya Verma,Returning,North,Punjab,Amritsar
+C2140,Rohan Menon,Returning,North,Delhi,New Delhi
+C2042,Karthik Joshi,Returning,North,Uttar Pradesh,Lucknow
+C2304,Suresh Agarwal,New,West,Gujarat,Surat
+C2631,Navya Choudhary,New,North,Punjab,Amritsar
+C3301,Arjun Iyer,New,North,Uttar Pradesh,Noida
+C2865,Aadhya Chatterjee,New,South,Tamil Nadu,Coimbatore
+C2446,Diya Joshi,New,South,Telangana,Warangal
+C2223,Ishaan Gupta,Returning,South,Telangana,Hyderabad
+C2062,Divya Bose,Returning,North,Uttar Pradesh,Noida
+C2983,Sneha Menon,New,East,Odisha,Bhubaneswar
+C2157,Neha Joshi,Returning,North,Delhi,New Delhi
+C3240,Aditya Mishra,Returning,West,Maharashtra,Mumbai
+C2501,Navya Chatterjee,Returning,North,Delhi,New Delhi
+C3183,Neha Sharma,Returning,North,Punjab,Ludhiana
+C2889,Ira Agarwal,Returning,South,Tamil Nadu,Coimbatore
+C3085,Diya Menon,Returning,West,Maharashtra,Mumbai
+C3266,Kiara Bose,Returning,North,Delhi,New Delhi
+C3200,Rohan Pillai,New,North,Punjab,Ludhiana
+C2194,Riya Menon,New,West,Gujarat,Ahmedabad
+C2401,Sneha Singh,Returning,North,Uttar Pradesh,Lucknow
+C2854,Sneha Reddy,Returning,North,Uttar Pradesh,Lucknow
+C2114,Ira Nair,New,East,Bihar,Patna
+C2647,Vivaan Rao,New,West,Gujarat,Surat
+C2770,Aditya Menon,New,West,Gujarat,Surat
+C2276,Sneha Verma,New,South,Karnataka,Mysuru
+C2702,Vihaan Iyer,Returning,North,Delhi,New Delhi
+C3249,Rahul Chatterjee,Returning,North,Uttar Pradesh,Kanpur
+C2989,Riya Rao,Returning,North,Delhi,New Delhi
+C2002,Divya Rao,New,North,Punjab,Ludhiana
+C3110,Saanvi Nair,Returning,North,Uttar Pradesh,Kanpur
+C2405,Diya Sharma,Returning,South,Tamil Nadu,Chennai
+C2985,Aadhya Mishra,New,South,Andhra Pradesh,Visakhapatnam
+C2163,Priya Gupta,New,South,Kerala,Thiruvananthapuram
+C2346,Myra Sharma,New,North,Uttar Pradesh,Kanpur
+C3361,Priya Chatterjee,New,South,Telangana,Warangal
+C3374,Sai Iyer,Returning,North,Uttar Pradesh,Kanpur
+C2188,Karthik Sharma,Returning,North,Uttar Pradesh,Lucknow
+C2354,Ramesh Pillai,Returning,North,Punjab,Ludhiana
+C2831,Manoj Reddy,New,South,Telangana,Hyderabad
+C3325,Aarav Das,Returning,North,Haryana,Faridabad
+C3011,Ishaan Reddy,Returning,South,Andhra Pradesh,Visakhapatnam
+C2586,Suresh Naidu,Returning,North,Haryana,Faridabad
+C3310,Neha Naidu,New,West,Maharashtra,Pune
+C2583,Aditya Verma,New,South,Tamil Nadu,Coimbatore
+C2880,Navya Patel,New,West,Gujarat,Ahmedabad
+C2991,Aadhya Nair,Returning,South,Karnataka,Mysuru
+C3032,Sneha Gupta,New,North,Uttar Pradesh,Noida
+C2408,Saanvi Pillai,Returning,West,Rajasthan,Udaipur
+C3155,Rohan Singh,New,East,Bihar,Patna
+C2413,Aditya Singh,Returning,West,Rajasthan,Udaipur
+C2119,Rahul Rao,New,West,Gujarat,Ahmedabad
+C2719,Navya Bose,New,East,Bihar,Patna
+C2997,Ananya Pillai,Returning,South,Telangana,Warangal
+C2563,Karthik Bose,Returning,South,Telangana,Hyderabad
+C2210,Sai Mishra,Returning,South,Karnataka,Mysuru
+C2169,Navya Das,New,West,Gujarat,Ahmedabad
+C2463,Ananya Reddy,Returning,North,Uttar Pradesh,Kanpur
+C3061,Krishna Reddy,Returning,West,Maharashtra,Pune
+C3048,Ananya Nair,New,South,Tamil Nadu,Coimbatore
+C3013,Aditya Naidu,Returning,South,Telangana,Hyderabad
+C2177,Karthik Das,Returning,East,Bihar,Patna
+C2207,Ishaan Das,New,South,Karnataka,Mysuru
+C2254,Sai Kumar,Returning,North,Uttar Pradesh,Kanpur
+C2728,Saanvi Gupta,Returning,South,Kerala,Kochi
+C2460,Priya Naidu,New,South,Telangana,Warangal
+C3174,Myra Naidu,New,North,Punjab,Ludhiana
+C2550,Reyansh Chatterjee,Returning,South,Kerala,Thiruvananthapuram
+C2777,Neha Singh,New,East,Bihar,Patna
+C2549,Sneha Singh,Returning,North,Haryana,Faridabad
+C2573,Arjun Kumar,New,North,Uttar Pradesh,Kanpur
+C2085,Riya Chatterjee,Returning,South,Andhra Pradesh,Guntur
+C3295,Karthik Gupta,Returning,East,Bihar,Patna
+C2153,Ramesh Rao,New,East,West Bengal,Howrah
+C2488,Rohan Reddy,Returning,East,West Bengal,Kolkata
+C3386,Anika Menon,Returning,West,Maharashtra,Pune
+C2745,Aarav Singh,Returning,North,Delhi,New Delhi
+C2246,Sai Sharma,Returning,West,Gujarat,Surat
+C2388,Saanvi Pillai,Returning,North,Haryana,Gurugram
+C2287,Suresh Reddy,Returning,South,Kerala,Thiruvananthapuram
+C2957,Sai Choudhary,New,South,Tamil Nadu,Coimbatore
+C3084,Aditya Agarwal,New,West,Gujarat,Ahmedabad
+C3254,Sneha Chatterjee,Returning,North,Uttar Pradesh,Noida
+C3129,Pooja Patel,Returning,South,Kerala,Thiruvananthapuram
+C2300,Aarav Nair,New,West,Gujarat,Ahmedabad
+C2011,Diya Choudhary,Returning,North,Uttar Pradesh,Noida
+C3007,Vihaan Das,Returning,South,Telangana,Hyderabad
+C3135,Divya Reddy,New,South,Kerala,Kochi
+C2387,Aadhya Naidu,Returning,East,Odisha,Bhubaneswar
+C3022,Arjun Pillai,New,South,Karnataka,Bengaluru
+C2612,Anika Das,New,South,Tamil Nadu,Chennai
+C2044,Navya Joshi,Returning,East,Bihar,Patna
+C2577,Karthik Bose,Returning,South,Andhra Pradesh,Visakhapatnam
+C2063,Krishna Mishra,Returning,East,West Bengal,Howrah
+C2301,Aditya Mishra,New,East,West Bengal,Howrah
+C2357,Reyansh Das,Returning,West,Rajasthan,Jaipur
+C2347,Ananya Chatterjee,Returning,South,Karnataka,Bengaluru
+C2687,Ananya Joshi,Returning,West,Rajasthan,Jaipur
+C3393,Divya Rao,Returning,West,Rajasthan,Udaipur
+C3203,Rohan Rao,New,East,West Bengal,Kolkata
+C2836,Kiara Choudhary,New,West,Gujarat,Surat
+C2064,Reyansh Rao,New,South,Telangana,Warangal
+C2652,Priya Verma,Returning,East,Bihar,Patna
+C2919,Karthik Rao,Returning,East,Odisha,Bhubaneswar
+C3256,Vihaan Rao,Returning,East,West Bengal,Kolkata
+C2105,Priya Singh,New,South,Tamil Nadu,Coimbatore
+C3158,Ananya Gupta,Returning,North,Punjab,Amritsar
+C3014,Kiara Verma,New,South,Tamil Nadu,Coimbatore
+C2367,Suresh Nair,New,South,Tamil Nadu,Coimbatore
+C3078,Arjun Verma,Returning,West,Maharashtra,Mumbai
+C2366,Rahul Chatterjee,New,South,Andhra Pradesh,Vijayawada
+C3259,Pooja Rao,New,South,Andhra Pradesh,Visakhapatnam
+C2559,Aarav Choudhary,New,North,Delhi,New Delhi
+C3024,Saanvi Choudhary,New,West,Rajasthan,Udaipur
+C2288,Ananya Joshi,Returning,South,Kerala,Kochi
+C3074,Sai Verma,New,South,Telangana,Warangal
+C2661,Ishaan Patel,Returning,East,West Bengal,Kolkata
+C2099,Ramesh Rao,Returning,North,Haryana,Gurugram
+C2656,Rahul Mishra,New,South,Tamil Nadu,Coimbatore
+C2035,Ira Das,New,North,Delhi,New Delhi
+C2116,Ramesh Pillai,New,South,Andhra Pradesh,Visakhapatnam
+C2737,Saanvi Gupta,New,North,Delhi,New Delhi
+C3244,Kiara Bose,New,West,Rajasthan,Jaipur
+C3371,Saanvi Choudhary,Returning,North,Delhi,New Delhi
+C3030,Sai Rao,Returning,South,Karnataka,Bengaluru
+C2525,Ishaan Rao,New,East,West Bengal,Howrah
+C2356,Ishaan Verma,Returning,North,Haryana,Faridabad
+C2557,Anika Gupta,New,South,Telangana,Hyderabad
+C3134,Diya Choudhary,Returning,South,Tamil Nadu,Coimbatore
+C2330,Ira Singh,New,North,Punjab,Ludhiana
+C3222,Sai Rao,Returning,West,Gujarat,Surat
+C2171,Suresh Bose,Returning,West,Gujarat,Surat
+C2008,Pooja Pillai,Returning,West,Maharashtra,Pune
+C3016,Saanvi Pillai,Returning,South,Tamil Nadu,Coimbatore
+C2978,Kiara Choudhary,Returning,North,Uttar Pradesh,Noida
+C3050,Sai Agarwal,New,North,Haryana,Faridabad
+C3063,Vivaan Menon,New,West,Rajasthan,Udaipur
+C3385,Anika Singh,New,West,Gujarat,Ahmedabad
+C2096,Ira Joshi,Returning,South,Andhra Pradesh,Guntur
+C2377,Priya Sharma,Returning,South,Andhra Pradesh,Vijayawada
+C3088,Riya Verma,Returning,South,Tamil Nadu,Chennai
+C2106,Navya Pillai,Returning,North,Delhi,New Delhi
+C2822,Kiara Patel,Returning,West,Rajasthan,Udaipur
+C2674,Vihaan Das,Returning,South,Kerala,Kochi
+C2009,Arjun Patel,New,East,West Bengal,Howrah
+C2213,Navya Sharma,Returning,North,Delhi,New Delhi
+C2663,Priya Singh,Returning,North,Haryana,Gurugram
+C2611,Arjun Naidu,Returning,East,West Bengal,Howrah
+C3299,Divya Joshi,Returning,South,Telangana,Warangal
+C3272,Anika Menon,New,West,Gujarat,Ahmedabad
+C2736,Manoj Gupta,New,North,Haryana,Gurugram
+C3224,Pooja Mishra,Returning,East,West Bengal,Howrah
+C2094,Ramesh Gupta,Returning,West,Maharashtra,Pune
+C3124,Aditya Kumar,New,North,Haryana,Faridabad
+C2412,Sneha Chatterjee,Returning,South,Andhra Pradesh,Guntur
+C2178,Ira Agarwal,New,South,Andhra Pradesh,Vijayawada
+C2040,Divya Singh,Returning,North,Delhi,New Delhi
+C3317,Anika Joshi,Returning,West,Rajasthan,Udaipur
+C2694,Divya Patel,New,North,Uttar Pradesh,Lucknow
+C3091,Karthik Menon,Returning,East,Odisha,Bhubaneswar
+C3041,Myra Sharma,New,West,Maharashtra,Nagpur
+C3072,Ira Mishra,Returning,North,Haryana,Gurugram
+C2464,Arjun Choudhary,Returning,South,Kerala,Thiruvananthapuram
+C2368,Rahul Iyer,Returning,South,Telangana,Hyderabad
+C3245,Suresh Mishra,New,West,Rajasthan,Udaipur
+C3115,Karthik Kumar,Returning,South,Kerala,Thiruvananthapuram
+C3279,Pooja Iyer,Returning,North,Delhi,New Delhi
+C2065,Diya Pillai,Returning,West,Gujarat,Surat
+C2351,Vihaan Rao,Returning,South,Karnataka,Bengaluru
+C3248,Navya Agarwal,Returning,South,Andhra Pradesh,Visakhapatnam
+C2693,Saanvi Singh,Returning,East,Odisha,Bhubaneswar
+C2860,Suresh Das,New,North,Uttar Pradesh,Lucknow
+C2165,Ananya Naidu,Returning,East,Bihar,Patna
+C2074,Myra Mishra,New,South,Karnataka,Mysuru
+C2947,Ishaan Reddy,Returning,South,Kerala,Kochi
+C2960,Ishaan Bose,Returning,North,Punjab,Ludhiana
+C2424,Anika Agarwal,New,East,Odisha,Bhubaneswar
+C2828,Riya Menon,Returning,North,Delhi,New Delhi
+C3387,Myra Mishra,Returning,East,Bihar,Patna
+C2206,Ananya Gupta,Returning,East,Odisha,Bhubaneswar
+C2069,Reyansh Agarwal,Returning,West,Rajasthan,Jaipur
+C2342,Rahul Menon,Returning,South,Andhra Pradesh,Vijayawada
+C3056,Krishna Bose,Returning,South,Telangana,Warangal
+C3145,Rohan Joshi,Returning,East,Odisha,Bhubaneswar
+C2665,Riya Patel,Returning,South,Tamil Nadu,Coimbatore
+C2969,Krishna Naidu,Returning,South,Karnataka,Mysuru
+C2474,Neha Naidu,Returning,East,Bihar,Patna
+C2107,Vihaan Reddy,Returning,East,Bihar,Patna
+C2047,Krishna Verma,Returning,South,Karnataka,Bengaluru
+C2731,Vivaan Singh,Returning,West,Gujarat,Ahmedabad
+C2005,Navya Patel,Returning,North,Haryana,Faridabad
+C2683,Anika Das,Returning,North,Delhi,New Delhi
+C3215,Karthik Iyer,Returning,East,Odisha,Bhubaneswar
+C2184,Ishaan Reddy,Returning,West,Rajasthan,Jaipur
+C2147,Aditya Gupta,Returning,North,Punjab,Amritsar
+C3073,Aadhya Iyer,New,North,Uttar Pradesh,Noida
+C2136,Neha Pillai,New,West,Maharashtra,Pune
+C3044,Arjun Bose,Returning,North,Haryana,Gurugram
+C2216,Pooja Mishra,New,North,Punjab,Amritsar
+C2476,Sai Chatterjee,Returning,East,West Bengal,Kolkata
+C3154,Divya Sharma,Returning,North,Punjab,Amritsar
+C2353,Divya Agarwal,New,West,Gujarat,Ahmedabad
+C3146,Riya Rao,Returning,South,Andhra Pradesh,Guntur
+C2751,Sai Nair,Returning,North,Haryana,Faridabad
+C2046,Vihaan Choudhary,New,East,Bihar,Patna
+C3349,Reyansh Bose,New,West,Rajasthan,Udaipur
+C2195,Aditya Bose,Returning,North,Haryana,Gurugram
+C3363,Ishaan Reddy,Returning,North,Haryana,Gurugram
+C2562,Anika Pillai,Returning,East,West Bengal,Howrah
+C3302,Aarav Naidu,New,West,Rajasthan,Jaipur
+C3242,Krishna Agarwal,New,North,Punjab,Amritsar
+C2468,Priya Pillai,Returning,North,Delhi,New Delhi
+C2635,Pooja Mishra,New,West,Maharashtra,Pune
+C2331,Priya Rao,New,East,Bihar,Patna
+C2593,Manoj Bose,Returning,North,Haryana,Faridabad
+C3010,Diya Reddy,Returning,North,Uttar Pradesh,Kanpur
+C2765,Krishna Patel,Returning,North,Uttar Pradesh,Kanpur
+C3096,Reyansh Patel,New,South,Tamil Nadu,Chennai
+C2539,Aarav Nair,Returning,East,Odisha,Bhubaneswar
+C2682,Sneha Gupta,Returning,North,Punjab,Ludhiana
+C3210,Manoj Rao,New,East,Odisha,Bhubaneswar
+C2112,Reyansh Gupta,New,North,Punjab,Ludhiana
+C2251,Aadhya Rao,Returning,North,Delhi,New Delhi
+C2250,Manoj Singh,New,East,West Bengal,Kolkata
+C2718,Aadhya Kumar,New,South,Kerala,Kochi
+C2345,Karthik Choudhary,New,South,Telangana,Hyderabad
+C3160,Suresh Iyer,Returning,East,Odisha,Bhubaneswar
+C2784,Anika Choudhary,Returning,South,Andhra Pradesh,Visakhapatnam
+C2567,Sneha Nair,Returning,West,Gujarat,Ahmedabad
+C2846,Priya Rao,Returning,North,Punjab,Ludhiana
+C2490,Karthik Pillai,New,South,Telangana,Hyderabad
+C2749,Ishaan Mishra,New,North,Haryana,Faridabad
+C2926,Divya Patel,New,North,Punjab,Ludhiana
+C2771,Navya Mishra,Returning,South,Andhra Pradesh,Guntur
+C3350,Diya Nair,Returning,North,Punjab,Ludhiana
+C2280,Pooja Iyer,New,South,Kerala,Kochi
+C2109,Riya Agarwal,New,South,Tamil Nadu,Coimbatore
+C2192,Sneha Iyer,New,South,Kerala,Kochi
+C3194,Sneha Agarwal,New,North,Uttar Pradesh,Lucknow
+C2403,Ira Singh,New,South,Andhra Pradesh,Visakhapatnam
+C3058,Krishna Choudhary,Returning,West,Maharashtra,Mumbai
+C2875,Ishaan Gupta,Returning,North,Delhi,New Delhi
+C2934,Reyansh Joshi,Returning,North,Uttar Pradesh,Kanpur
+C2393,Rahul Nair,New,North,Delhi,New Delhi
+C2208,Riya Chatterjee,New,North,Punjab,Amritsar
+C2605,Aditya Menon,New,North,Delhi,New Delhi
+C2619,Rahul Sharma,New,North,Uttar Pradesh,Noida
+C2685,Karthik Agarwal,Returning,East,Bihar,Patna
+C3205,Sneha Singh,Returning,East,Odisha,Bhubaneswar
+C2610,Anika Verma,Returning,South,Andhra Pradesh,Visakhapatnam
+C2977,Riya Kumar,New,North,Haryana,Gurugram
+C3383,Riya Iyer,Returning,West,Gujarat,Surat
+C2943,Ishaan Patel,Returning,South,Andhra Pradesh,Visakhapatnam
+C2827,Aditya Das,New,North,Uttar Pradesh,Noida
+C3339,Priya Nair,New,South,Kerala,Thiruvananthapuram
+C2296,Saanvi Nair,Returning,West,Rajasthan,Jaipur
+C2358,Suresh Choudhary,Returning,South,Telangana,Warangal
+C2608,Rahul Naidu,New,North,Delhi,New Delhi
+C2667,Aditya Menon,Returning,North,Punjab,Ludhiana
+C3121,Manoj Pillai,New,North,Haryana,Faridabad
+C2173,Suresh Pillai,Returning,North,Delhi,New Delhi
+C2594,Reyansh Iyer,Returning,West,Rajasthan,Udaipur
+C3230,Ira Sharma,Returning,East,Odisha,Bhubaneswar
+C2735,Divya Rao,Returning,North,Haryana,Faridabad
+C2360,Ishaan Patel,New,South,Telangana,Warangal
+C2746,Rohan Nair,Returning,South,Karnataka,Mysuru
+C3269,Manoj Joshi,New,East,West Bengal,Kolkata
+C2564,Ananya Reddy,Returning,West,Rajasthan,Udaipur
+C2001,Ishaan Gupta,Returning,South,Karnataka,Bengaluru
+C3130,Karthik Das,Returning,North,Delhi,New Delhi
+C2255,Karthik Bose,New,East,Bihar,Patna
+C2060,Aditya Joshi,New,South,Karnataka,Mysuru
+C3126,Sai Patel,Returning,East,Bihar,Patna
+C2198,Diya Agarwal,New,West,Gujarat,Surat
+C2298,Suresh Rao,Returning,East,Odisha,Bhubaneswar
+C2221,Divya Agarwal,Returning,West,Maharashtra,Pune
+C2278,Kiara Mishra,Returning,South,Telangana,Hyderabad
+C2461,Vihaan Agarwal,New,North,Punjab,Amritsar
+C2269,Rohan Menon,Returning,East,Odisha,Bhubaneswar
+C2118,Rahul Gupta,Returning,South,Kerala,Kochi
+C2917,Arjun Bose,Returning,South,Karnataka,Mysuru
+C3037,Arjun Bose,New,South,Karnataka,Mysuru
+C2320,Kiara Choudhary,Returning,North,Uttar Pradesh,Noida
+C2747,Krishna Menon,New,North,Uttar Pradesh,Lucknow
+C2787,Sneha Naidu,Returning,South,Andhra Pradesh,Guntur
+C2863,Krishna Kumar,Returning,South,Telangana,Hyderabad
+C2212,Ramesh Chatterjee,Returning,North,Haryana,Faridabad
+C2027,Reyansh Mishra,Returning,West,Gujarat,Surat
+C2838,Diya Sharma,New,West,Rajasthan,Jaipur
+C3052,Saanvi Kumar,Returning,North,Haryana,Faridabad
+C3294,Aarav Singh,New,South,Karnataka,Mysuru
+C2592,Krishna Iyer,New,East,Odisha,Bhubaneswar
+C2359,Navya Choudhary,Returning,South,Andhra Pradesh,Vijayawada
+C2314,Aditya Chatterjee,Returning,East,Odisha,Bhubaneswar
+C2372,Anika Rao,Returning,North,Haryana,Gurugram
+C3217,Ananya Pillai,Returning,North,Haryana,Gurugram
+C2161,Kiara Singh,Returning,East,West Bengal,Kolkata
+C3332,Priya Chatterjee,Returning,South,Telangana,Hyderabad
+C3123,Karthik Verma,Returning,North,Delhi,New Delhi
+C3049,Rahul Mishra,Returning,North,Punjab,Amritsar
+C3286,Reyansh Singh,New,East,West Bengal,Kolkata
+C2671,Ananya Kumar,Returning,North,Uttar Pradesh,Kanpur
+C2757,Anika Das,New,West,Maharashtra,Mumbai
+C2741,Kiara Rao,Returning,East,West Bengal,Howrah
+C2882,Kiara Singh,Returning,West,Maharashtra,Mumbai
+C3354,Rohan Bose,Returning,South,Tamil Nadu,Coimbatore
+C3159,Manoj Choudhary,New,North,Delhi,New Delhi
+C2918,Aarav Sharma,New,North,Haryana,Faridabad
+C2500,Aarav Singh,New,South,Karnataka,Bengaluru
+C2078,Arjun Patel,New,South,Kerala,Kochi
+C2811,Vihaan Nair,Returning,South,Kerala,Kochi
+C3381,Vivaan Naidu,New,South,Telangana,Warangal
+C2970,Manoj Naidu,Returning,South,Kerala,Kochi
+C3220,Ramesh Das,Returning,North,Uttar Pradesh,Noida
+C2899,Pooja Choudhary,Returning,West,Rajasthan,Udaipur
+C2419,Aarav Patel,Returning,South,Kerala,Kochi
+C3015,Karthik Menon,Returning,West,Rajasthan,Jaipur
+C2470,Reyansh Naidu,Returning,East,West Bengal,Howrah
+C2072,Vivaan Agarwal,Returning,East,Odisha,Bhubaneswar
+C3138,Neha Patel,Returning,South,Kerala,Thiruvananthapuram
+C3105,Manoj Rao,New,North,Uttar Pradesh,Lucknow
+C3065,Diya Agarwal,Returning,West,Gujarat,Ahmedabad
+C3175,Ananya Verma,New,South,Andhra Pradesh,Vijayawada
+C2614,Saanvi Chatterjee,New,North,Haryana,Faridabad
+C2571,Ramesh Kumar,Returning,East,Odisha,Bhubaneswar
+C2371,Ishaan Verma,Returning,South,Tamil Nadu,Coimbatore
+C2415,Ishaan Patel,New,East,West Bengal,Kolkata
+C3153,Neha Naidu,Returning,North,Punjab,Ludhiana
+C2826,Pooja Pillai,New,East,West Bengal,Howrah
+C2935,Reyansh Menon,Returning,South,Kerala,Kochi
+C2385,Vihaan Rao,Returning,East,Odisha,Bhubaneswar
+C2802,Aarav Kumar,Returning,West,Gujarat,Surat
+C3219,Neha Iyer,New,West,Maharashtra,Pune
+C3043,Sai Naidu,New,South,Andhra Pradesh,Visakhapatnam
+C2756,Aditya Nair,New,South,Andhra Pradesh,Visakhapatnam
+C3367,Navya Singh,Returning,North,Delhi,New Delhi
+C2507,Pooja Nair,New,South,Kerala,Thiruvananthapuram
+C2885,Suresh Chatterjee,New,North,Punjab,Amritsar
+C2477,Divya Das,Returning,South,Andhra Pradesh,Vijayawada
+C2451,Kiara Bose,Returning,North,Punjab,Ludhiana
+C3027,Ananya Chatterjee,Returning,South,Karnataka,Bengaluru
+C2786,Ananya Chatterjee,Returning,East,West Bengal,Howrah
+C3351,Vihaan Kumar,Returning,North,Uttar Pradesh,Lucknow
+C2209,Ananya Sharma,New,West,Rajasthan,Udaipur
+C2597,Krishna Patel,Returning,North,Uttar Pradesh,Noida
+C3338,Arjun Menon,Returning,East,West Bengal,Howrah
+C2362,Vivaan Naidu,New,South,Karnataka,Bengaluru
+C2531,Navya Kumar,New,West,Maharashtra,Mumbai
+C2462,Rohan Singh,Returning,North,Haryana,Gurugram
+C3001,Karthik Chatterjee,Returning,South,Andhra Pradesh,Visakhapatnam
+C2555,Ramesh Kumar,New,East,Odisha,Bhubaneswar
+C2309,Pooja Kumar,Returning,East,Bihar,Patna
+C2622,Sai Joshi,Returning,North,Punjab,Amritsar
+C2277,Navya Nair,Returning,East,Bihar,Patna
+C2227,Vihaan Patel,Returning,South,Kerala,Kochi
+C2643,Karthik Agarwal,Returning,South,Kerala,Thiruvananthapuram
+C3373,Sneha Joshi,Returning,South,Tamil Nadu,Coimbatore
+C2379,Myra Das,Returning,South,Telangana,Hyderabad
+C2808,Rohan Mishra,New,East,West Bengal,Kolkata
+C2695,Vivaan Pillai,Returning,West,Maharashtra,Nagpur
+C2442,Neha Bose,New,North,Punjab,Amritsar
+C2703,Anika Nair,Returning,North,Haryana,Gurugram
+C2873,Myra Iyer,Returning,South,Telangana,Hyderabad
+C2218,Krishna Menon,Returning,North,Haryana,Gurugram
+C2637,Rohan Rao,Returning,North,Uttar Pradesh,Kanpur
+C2589,Krishna Das,Returning,South,Telangana,Warangal
+C3026,Saanvi Singh,Returning,South,Tamil Nadu,Chennai
+C2783,Sneha Nair,Returning,East,West Bengal,Kolkata
+C2404,Ishaan Kumar,Returning,East,Bihar,Patna
+C3020,Myra Pillai,Returning,East,Bihar,Patna
+C2328,Karthik Kumar,New,East,West Bengal,Kolkata
+C2723,Aadhya Pillai,Returning,South,Tamil Nadu,Coimbatore
+C2690,Kiara Nair,Returning,North,Delhi,New Delhi
+C2921,Krishna Menon,Returning,South,Telangana,Hyderabad
+C3113,Vivaan Mishra,Returning,East,Bihar,Patna
+C2792,Pooja Reddy,Returning,South,Telangana,Warangal
+C2914,Priya Kumar,New,North,Haryana,Gurugram
+C2906,Riya Mishra,Returning,East,West Bengal,Howrah
+C2844,Ananya Reddy,Returning,South,Kerala,Kochi
+C2798,Aadhya Das,Returning,North,Delhi,New Delhi
+C2892,Arjun Pillai,New,East,Bihar,Patna
+C2956,Diya Joshi,New,North,Delhi,New Delhi
+C2273,Neha Agarwal,New,West,Rajasthan,Udaipur
+C3071,Navya Reddy,New,West,Maharashtra,Nagpur
+C2454,Pooja Reddy,Returning,North,Delhi,New Delhi
+C2920,Pooja Nair,Returning,West,Rajasthan,Jaipur
+C2283,Priya Nair,New,West,Rajasthan,Udaipur
+C2552,Kiara Iyer,New,East,Bihar,Patna
+C2588,Anika Agarwal,Returning,South,Telangana,Warangal
+C3144,Kiara Singh,New,South,Karnataka,Mysuru
+C2197,Rahul Bose,New,East,West Bengal,Kolkata
+C2427,Suresh Naidu,Returning,North,Uttar Pradesh,Noida
+C2215,Myra Agarwal,Returning,East,West Bengal,Kolkata
+C2240,Sneha Joshi,Returning,West,Gujarat,Surat
+C2130,Saanvi Bose,New,South,Karnataka,Mysuru
+C2936,Rahul Gupta,New,West,Rajasthan,Udaipur
+C2510,Anika Choudhary,New,South,Telangana,Hyderabad
+C2349,Priya Pillai,Returning,South,Telangana,Hyderabad
+C2242,Rohan Bose,New,North,Uttar Pradesh,Lucknow
+C2497,Arjun Verma,Returning,South,Kerala,Thiruvananthapuram
+C2390,Ishaan Choudhary,New,South,Tamil Nadu,Coimbatore
+C2016,Vivaan Gupta,New,East,West Bengal,Howrah
+C2182,Ananya Patel,Returning,West,Rajasthan,Udaipur
+C2504,Priya Chatterjee,Returning,West,Rajasthan,Jaipur
+C2925,Ira Iyer,Returning,West,Rajasthan,Udaipur
+C2560,Kiara Agarwal,New,South,Tamil Nadu,Chennai
+C2893,Ishaan Nair,Returning,North,Haryana,Gurugram
+C2755,Aadhya Nair,Returning,East,Odisha,Bhubaneswar
+C3395,Priya Pillai,Returning,South,Andhra Pradesh,Visakhapatnam
+C3265,Vivaan Bose,Returning,South,Telangana,Warangal
+C2677,Diya Chatterjee,Returning,South,Karnataka,Bengaluru
+C3276,Pooja Agarwal,Returning,North,Punjab,Ludhiana
+C2984,Vihaan Patel,Returning,North,Delhi,New Delhi
+C2483,Anika Joshi,Returning,West,Gujarat,Ahmedabad
+C3094,Ramesh Verma,Returning,North,Delhi,New Delhi
+C2941,Sneha Mishra,New,East,West Bengal,Kolkata
+C2843,Vihaan Das,Returning,North,Haryana,Faridabad
+C2861,Karthik Kumar,Returning,East,Bihar,Patna
+C2908,Priya Das,Returning,South,Andhra Pradesh,Visakhapatnam
+C2204,Ira Agarwal,Returning,East,West Bengal,Howrah
+C2734,Rohan Sharma,Returning,South,Karnataka,Bengaluru
+C2491,Karthik Das,Returning,East,Bihar,Patna
+C3234,Suresh Joshi,New,East,West Bengal,Kolkata
+C2102,Anika Mishra,Returning,South,Kerala,Kochi
+C2205,Kiara Pillai,Returning,East,Odisha,Bhubaneswar
+C3127,Karthik Verma,New,South,Karnataka,Bengaluru
+C3070,Ramesh Menon,New,South,Tamil Nadu,Chennai
+C2874,Rahul Gupta,Returning,South,Kerala,Kochi
+C2972,Sai Gupta,New,East,West Bengal,Kolkata
+C3181,Divya Choudhary,New,South,Andhra Pradesh,Vijayawada
+C2014,Aditya Agarwal,Returning,South,Kerala,Thiruvananthapuram
+C2658,Riya Chatterjee,Returning,South,Telangana,Warangal
+C2332,Rohan Das,Returning,South,Andhra Pradesh,Guntur
+C2303,Priya Reddy,New,East,Odisha,Bhubaneswar
+C2558,Rahul Nair,Returning,South,Karnataka,Mysuru
+C2306,Ira Reddy,New,South,Karnataka,Mysuru
+C2623,Arjun Gupta,Returning,South,Andhra Pradesh,Guntur
+C3197,Vihaan Pillai,New,West,Rajasthan,Udaipur
+C2790,Sai Bose,Returning,North,Punjab,Amritsar
+C2778,Sai Naidu,Returning,South,Andhra Pradesh,Visakhapatnam
+C3062,Rahul Rao,Returning,North,Haryana,Gurugram
+C2092,Navya Patel,Returning,North,Delhi,New Delhi
+C2068,Rahul Rao,Returning,South,Karnataka,Bengaluru
+C3185,Vihaan Menon,New,North,Delhi,New Delhi
+C2113,Diya Agarwal,New,East,Bihar,Patna
+C2565,Neha Joshi,Returning,West,Maharashtra,Mumbai
+C2361,Aditya Patel,Returning,North,Punjab,Ludhiana
+C2636,Diya Agarwal,New,East,Bihar,Patna
+C2937,Vihaan Gupta,Returning,West,Rajasthan,Jaipur
+C2133,Diya Pillai,New,South,Telangana,Warangal
+C3384,Diya Bose,New,North,Punjab,Ludhiana
+C2800,Navya Reddy,Returning,North,Uttar Pradesh,Kanpur
+C2237,Arjun Nair,Returning,East,West Bengal,Howrah
+C2793,Arjun Menon,Returning,North,Haryana,Gurugram
+C2720,Priya Pillai,New,North,Delhi,New Delhi
+C2435,Krishna Naidu,New,East,West Bengal,Kolkata
+C3397,Sai Nair,Returning,North,Punjab,Ludhiana
+C2455,Vivaan Gupta,New,North,Haryana,Faridabad
+C2545,Anika Choudhary,Returning,West,Gujarat,Surat
+C2572,Ishaan Patel,New,North,Punjab,Amritsar
+C3168,Myra Patel,Returning,North,Delhi,New Delhi
+C2352,Saanvi Das,New,West,Maharashtra,Nagpur
+C2496,Karthik Naidu,New,East,West Bengal,Kolkata
+C2162,Karthik Singh,Returning,East,West Bengal,Howrah
+C2082,Vivaan Joshi,Returning,South,Telangana,Hyderabad
+C3012,Reyansh Das,New,East,West Bengal,Kolkata
+C2013,Navya Rao,Returning,East,Bihar,Patna
+C2057,Riya Gupta,New,South,Andhra Pradesh,Visakhapatnam
+C2323,Suresh Mishra,New,South,Telangana,Hyderabad
+C2174,Myra Gupta,New,South,Kerala,Thiruvananthapuram
+C3186,Sai Reddy,Returning,East,Odisha,Bhubaneswar
+C2810,Ira Chatterjee,New,South,Karnataka,Mysuru
+C2680,Pooja Agarwal,Returning,East,Bihar,Patna
+C2965,Krishna Joshi,Returning,South,Andhra Pradesh,Visakhapatnam
+C2762,Navya Kumar,Returning,South,Andhra Pradesh,Guntur
+C2851,Saanvi Sharma,Returning,North,Haryana,Gurugram
+C2646,Neha Joshi,New,South,Karnataka,Bengaluru
+C2995,Arjun Bose,Returning,South,Telangana,Hyderabad
+C2472,Aditya Kumar,Returning,East,Odisha,Bhubaneswar
+C3309,Aditya Choudhary,Returning,South,Karnataka,Bengaluru
+C2100,Ishaan Kumar,New,North,Uttar Pradesh,Lucknow
+C2128,Vihaan Chatterjee,Returning,West,Gujarat,Surat
+C3191,Reyansh Sharma,Returning,North,Uttar Pradesh,Kanpur
+C2252,Priya Nair,Returning,East,Bihar,Patna
+C2003,Riya Pillai,Returning,South,Andhra Pradesh,Visakhapatnam
+C2186,Krishna Reddy,New,East,West Bengal,Kolkata
+C2684,Aditya Bose,Returning,South,Telangana,Hyderabad
+C3270,Pooja Bose,New,South,Tamil Nadu,Chennai
+C3323,Reyansh Agarwal,New,East,Odisha,Bhubaneswar
+C3359,Kiara Das,Returning,West,Maharashtra,Pune
+C3128,Kiara Verma,Returning,East,Bihar,Patna
+C3187,Rohan Kumar,Returning,West,Rajasthan,Udaipur
+C3039,Vivaan Reddy,Returning,South,Andhra Pradesh,Visakhapatnam
+C2141,Rohan Kumar,New,South,Karnataka,Mysuru
+C3198,Vihaan Agarwal,Returning,South,Kerala,Thiruvananthapuram
+C2967,Myra Choudhary,Returning,West,Gujarat,Ahmedabad
+C2263,Sneha Iyer,Returning,West,Rajasthan,Udaipur
+C2400,Diya Agarwal,Returning,West,Maharashtra,Mumbai
+C2037,Neha Agarwal,Returning,East,West Bengal,Howrah
+C3260,Myra Nair,Returning,East,Odisha,Bhubaneswar
+C2392,Aditya Pillai,Returning,South,Telangana,Warangal
+C2430,Ananya Iyer,Returning,East,West Bengal,Howrah
+C2833,Riya Menon,Returning,East,West Bengal,Howrah
+C3324,Priya Reddy,Returning,North,Haryana,Gurugram
+C2832,Neha Choudhary,New,South,Tamil Nadu,Chennai
+C2348,Priya Das,Returning,East,Bihar,Patna
+C2870,Aarav Mishra,New,South,Tamil Nadu,Chennai
+C2774,Riya Rao,Returning,East,Bihar,Patna
+C2871,Karthik Menon,New,North,Delhi,New Delhi
+C2740,Diya Joshi,Returning,East,Bihar,Patna
+C3034,Riya Naidu,Returning,East,West Bengal,Howrah
+C2678,Arjun Mishra,Returning,South,Tamil Nadu,Coimbatore
+C2782,Neha Agarwal,New,West,Maharashtra,Pune
+C2425,Aditya Menon,Returning,East,Odisha,Bhubaneswar
+C3176,Ishaan Patel,Returning,East,West Bengal,Kolkata
+C3258,Rahul Kumar,Returning,North,Delhi,New Delhi
+C2146,Rohan Joshi,Returning,North,Punjab,Amritsar
+C2448,Diya Kumar,Returning,South,Telangana,Hyderabad
+C2422,Myra Pillai,New,South,Tamil Nadu,Chennai
+C2699,Sneha Pillai,New,West,Maharashtra,Pune
+C2772,Aarav Iyer,New,South,Telangana,Warangal
+C2905,Ananya Agarwal,Returning,North,Uttar Pradesh,Lucknow
+C2704,Karthik Sharma,Returning,East,West Bengal,Kolkata
+C2097,Karthik Agarwal,Returning,South,Kerala,Kochi
+C2411,Ramesh Verma,New,South,Tamil Nadu,Chennai
+C2942,Aarav Bose,Returning,South,Telangana,Hyderabad
+C2039,Aadhya Iyer,Returning,West,Rajasthan,Jaipur
+C3283,Ramesh Pillai,New,East,West Bengal,Kolkata
+C2423,Saanvi Agarwal,Returning,North,Haryana,Gurugram
+C2546,Priya Singh,Returning,South,Karnataka,Bengaluru
+C2763,Karthik Pillai,Returning,East,West Bengal,Kolkata
+C2268,Ananya Pillai,New,North,Haryana,Faridabad
+C3188,Aadhya Nair,Returning,West,Maharashtra,Pune
+C3172,Riya Das,Returning,South,Tamil Nadu,Coimbatore
+C3264,Pooja Naidu,New,South,Telangana,Warangal
+C2939,Arjun Menon,New,East,Odisha,Bhubaneswar
+C3370,Arjun Das,New,North,Delhi,New Delhi
+C3182,Sneha Joshi,New,South,Karnataka,Bengaluru
+C2691,Kiara Bose,Returning,South,Andhra Pradesh,Guntur
+C3100,Navya Menon,New,North,Delhi,New Delhi
+C3378,Krishna Verma,Returning,North,Punjab,Ludhiana
+C2641,Diya Das,Returning,North,Punjab,Amritsar
+C2093,Arjun Choudhary,New,East,Bihar,Patna
+C2686,Riya Agarwal,Returning,South,Tamil Nadu,Chennai
+C2257,Pooja Menon,Returning,South,Kerala,Thiruvananthapuram
+C2312,Arjun Gupta,New,North,Delhi,New Delhi
+C3353,Kiara Naidu,Returning,North,Uttar Pradesh,Kanpur
+C3277,Reyansh Patel,New,North,Uttar Pradesh,Kanpur
+C3232,Kiara Verma,New,South,Telangana,Warangal
+C3337,Myra Iyer,Returning,North,Delhi,New Delhi
+C2607,Arjun Rao,Returning,West,Gujarat,Surat
+C3285,Arjun Verma,Returning,North,Punjab,Ludhiana
+C2966,Suresh Sharma,Returning,South,Karnataka,Bengaluru
+C3229,Sai Chatterjee,Returning,West,Gujarat,Surat
+C2004,Aditya Patel,New,South,Karnataka,Bengaluru
+C2398,Vihaan Bose,New,North,Delhi,New Delhi
+C3150,Suresh Singh,Returning,South,Kerala,Thiruvananthapuram
+C2634,Rohan Kumar,New,North,Haryana,Gurugram
+C2271,Ananya Rao,Returning,East,West Bengal,Howrah
+C2087,Manoj Singh,Returning,South,Karnataka,Mysuru
+C2144,Neha Patel,Returning,North,Delhi,New Delhi
+C3239,Suresh Mishra,Returning,East,Odisha,Bhubaneswar
+C2294,Krishna Pillai,Returning,South,Andhra Pradesh,Vijayawada
+C2679,Divya Chatterjee,New,West,Maharashtra,Pune
+C2642,Divya Mishra,Returning,South,Karnataka,Bengaluru
+C2773,Suresh Pillai,Returning,North,Punjab,Amritsar
+C2794,Divya Menon,New,West,Maharashtra,Pune
+C2681,Sneha Agarwal,Returning,East,West Bengal,Kolkata
+C2666,Karthik Pillai,Returning,North,Delhi,New Delhi
+C2033,Arjun Iyer,Returning,East,West Bengal,Howrah
+C3179,Saanvi Pillai,Returning,West,Rajasthan,Udaipur
+C2524,Suresh Verma,New,East,Odisha,Bhubaneswar
+C2897,Ishaan Pillai,Returning,West,Gujarat,Surat
+C3233,Priya Naidu,New,South,Andhra Pradesh,Guntur
+C3169,Suresh Menon,Returning,North,Delhi,New Delhi
+C2979,Sneha Patel,Returning,North,Haryana,Gurugram
+C3028,Ramesh Singh,New,South,Andhra Pradesh,Vijayawada
+C3082,Suresh Rao,Returning,South,Kerala,Thiruvananthapuram
+C3143,Aadhya Menon,New,East,Odisha,Bhubaneswar
+C2961,Myra Das,Returning,North,Delhi,New Delhi
+C2627,Suresh Verma,Returning,North,Haryana,Gurugram
+C3280,Pooja Rao,New,East,West Bengal,Howrah
+C2582,Rahul Menon,Returning,South,Kerala,Thiruvananthapuram
+C3045,Sneha Rao,Returning,East,Odisha,Bhubaneswar
+C2217,Kiara Sharma,New,South,Telangana,Warangal
+C2739,Navya Choudhary,New,South,Kerala,Thiruvananthapuram
+C3167,Myra Verma,Returning,East,Odisha,Bhubaneswar
+C2168,Aditya Pillai,New,West,Gujarat,Surat
+C2024,Karthik Verma,New,South,Karnataka,Bengaluru
+C2124,Ishaan Reddy,Returning,East,West Bengal,Howrah
+C3147,Neha Choudhary,New,North,Delhi,New Delhi
+C2335,Arjun Agarwal,Returning,East,Bihar,Patna
+C2241,Manoj Das,Returning,South,Kerala,Thiruvananthapuram
+C2220,Navya Joshi,Returning,West,Maharashtra,Pune
+C2219,Rohan Bose,Returning,West,Maharashtra,Pune
+C2048,Aditya Mishra,Returning,East,Odisha,Bhubaneswar
+C3336,Saanvi Menon,New,East,Odisha,Bhubaneswar
+C3208,Pooja Mishra,New,West,Maharashtra,Mumbai
+C2759,Neha Mishra,New,South,Andhra Pradesh,Visakhapatnam
+C2244,Priya Patel,New,South,Kerala,Kochi
+C2202,Ramesh Das,Returning,North,Haryana,Gurugram
+C2337,Karthik Iyer,Returning,South,Kerala,Thiruvananthapuram
+C2416,Diya Pillai,Returning,South,Telangana,Warangal
+C2121,Karthik Das,New,West,Maharashtra,Pune
+C2958,Divya Rao,Returning,East,West Bengal,Kolkata
+C2248,Vivaan Gupta,Returning,South,Kerala,Thiruvananthapuram
+C2055,Krishna Gupta,New,South,Telangana,Warangal
+C2049,Sneha Agarwal,Returning,East,West Bengal,Kolkata
+C2903,Reyansh Pillai,Returning,East,Odisha,Bhubaneswar
+C2245,Sai Gupta,Returning,South,Tamil Nadu,Chennai
+C2533,Rohan Das,Returning,North,Uttar Pradesh,Kanpur
+C2302,Ananya Chatterjee,New,North,Haryana,Faridabad
+C2599,Ira Mishra,New,South,Kerala,Kochi
+C2495,Aarav Naidu,Returning,East,Bihar,Patna
+C2659,Rohan Das,Returning,North,Punjab,Amritsar
+C3365,Karthik Bose,New,North,Uttar Pradesh,Noida
+C3125,Arjun Joshi,Returning,East,Bihar,Patna
+C2421,Rohan Naidu,New,South,Telangana,Hyderabad
+C3055,Sai Chatterjee,New,West,Maharashtra,Nagpur
+C2975,Ananya Reddy,Returning,North,Delhi,New Delhi
+C3253,Suresh Das,Returning,West,Maharashtra,Nagpur
+C2478,Diya Gupta,Returning,West,Rajasthan,Udaipur
+C2904,Myra Singh,New,West,Maharashtra,Pune
+C2796,Kiara Choudhary,Returning,East,West Bengal,Howrah
+C2543,Neha Das,Returning,West,Maharashtra,Pune
+C2438,Diya Nair,Returning,South,Karnataka,Bengaluru
+C2633,Ishaan Agarwal,Returning,South,Kerala,Kochi
+C2253,Karthik Nair,New,South,Telangana,Hyderabad
+C2894,Krishna Nair,Returning,North,Haryana,Faridabad
+C2982,Priya Sharma,Returning,West,Maharashtra,Mumbai
+C3111,Neha Menon,Returning,South,Andhra Pradesh,Vijayawada
+C2363,Rahul Bose,New,South,Karnataka,Bengaluru
+C2519,Vivaan Kumar,Returning,South,Karnataka,Bengaluru
+C2059,Ramesh Verma,Returning,East,Odisha,Bhubaneswar
+C2859,Riya Rao,Returning,West,Maharashtra,Pune
+C2487,Pooja Joshi,New,East,Odisha,Bhubaneswar
+C2061,Neha Mishra,New,South,Karnataka,Bengaluru
+C2492,Manoj Sharma,New,West,Gujarat,Ahmedabad
+C3368,Priya Nair,Returning,West,Maharashtra,Pune
+C2407,Divya Sharma,New,South,Telangana,Hyderabad
+C2084,Saanvi Rao,New,East,Bihar,Patna
+C2386,Aadhya Das,Returning,East,Bihar,Patna
+C2439,Arjun Singh,Returning,South,Karnataka,Bengaluru
+C2327,Suresh Verma,Returning,East,Bihar,Patna
+C2713,Krishna Agarwal,Returning,South,Karnataka,Bengaluru
+C2098,Ramesh Nair,Returning,South,Kerala,Kochi
+C2409,Sai Choudhary,Returning,South,Kerala,Thiruvananthapuram
+C3177,Riya Iyer,Returning,West,Rajasthan,Jaipur
+C2676,Pooja Rao,Returning,North,Punjab,Amritsar
+C2265,Priya Mishra,Returning,South,Telangana,Warangal
+C2976,Aarav Choudhary,Returning,South,Karnataka,Mysuru
+C2953,Vivaan Kumar,New,North,Punjab,Ludhiana
+C2804,Riya Joshi,Returning,South,Tamil Nadu,Coimbatore
+C3017,Reyansh Iyer,Returning,South,Kerala,Thiruvananthapuram
+C3288,Pooja Kumar,Returning,South,Karnataka,Bengaluru
+C2852,Kiara Bose,Returning,West,Gujarat,Surat
+C2270,Kiara Reddy,New,West,Maharashtra,Pune
+C3268,Navya Pillai,Returning,East,Odisha,Bhubaneswar
+C2230,Vivaan Verma,Returning,North,Delhi,New Delhi
+C3075,Reyansh Patel,Returning,West,Gujarat,Surat
+C2638,Navya Menon,Returning,East,Bihar,Patna
+C3035,Manoj Bose,Returning,South,Andhra Pradesh,Guntur
+C3161,Rohan Rao,Returning,West,Rajasthan,Jaipur
+C2077,Rohan Pillai,Returning,North,Haryana,Faridabad
+C2343,Navya Rao,New,West,Rajasthan,Udaipur
+C2820,Manoj Bose,Returning,South,Karnataka,Bengaluru
+C2847,Manoj Gupta,New,North,Delhi,New Delhi
+C2580,Ira Sharma,New,West,Rajasthan,Udaipur
+C3355,Rahul Naidu,Returning,West,Gujarat,Ahmedabad
+C2845,Rahul Rao,Returning,South,Andhra Pradesh,Vijayawada
+C2076,Aarav Menon,New,South,Kerala,Thiruvananthapuram
+C2879,Navya Verma,Returning,East,West Bengal,Howrah
+C2391,Aditya Reddy,Returning,East,Odisha,Bhubaneswar
+C3109,Myra Verma,Returning,South,Tamil Nadu,Coimbatore
+C2819,Ishaan Menon,New,West,Maharashtra,Mumbai
+C2190,Riya Patel,Returning,West,Rajasthan,Udaipur
+C2629,Neha Mishra,Returning,North,Delhi,New Delhi
+C2949,Navya Naidu,Returning,West,Gujarat,Ahmedabad
+C2150,Kiara Pillai,New,East,Bihar,Patna
+C2711,Ira Verma,Returning,West,Rajasthan,Jaipur
+C3343,Rohan Patel,Returning,North,Haryana,Faridabad
+C3209,Aarav Sharma,Returning,North,Punjab,Ludhiana
+C2856,Ananya Patel,Returning,West,Rajasthan,Jaipur
+C2952,Vihaan Das,Returning,North,Uttar Pradesh,Kanpur
+C3204,Myra Patel,New,North,Uttar Pradesh,Lucknow
+C2639,Karthik Choudhary,Returning,East,West Bengal,Kolkata
+C2994,Ishaan Gupta,Returning,South,Telangana,Hyderabad
+C2222,Pooja Das,New,South,Kerala,Thiruvananthapuram
+C2452,Ananya Chatterjee,Returning,West,Rajasthan,Jaipur
+C2066,Suresh Verma,New,North,Punjab,Ludhiana
+C2654,Manoj Iyer,New,West,Gujarat,Ahmedabad
+C2293,Pooja Gupta,Returning,North,Uttar Pradesh,Noida
+C3029,Anika Choudhary,New,East,West Bengal,Kolkata
+C3379,Anika Choudhary,Returning,West,Gujarat,Surat
+C2839,Rohan Pillai,Returning,East,Bihar,Patna
+C2872,Aadhya Mishra,Returning,West,Gujarat,Surat
+C2292,Kiara Naidu,Returning,East,Odisha,Bhubaneswar
+C2862,Neha Nair,New,West,Maharashtra,Mumbai
+C3314,Vivaan Naidu,New,West,Gujarat,Ahmedabad
+C2333,Diya Nair,New,South,Telangana,Warangal
+C2021,Ira Iyer,Returning,North,Delhi,New Delhi
+C2672,Riya Sharma,New,South,Kerala,Thiruvananthapuram
+C3201,Neha Joshi,New,South,Kerala,Kochi
+C2547,Aarav Iyer,Returning,West,Rajasthan,Udaipur
+C2829,Navya Verma,Returning,East,West Bengal,Howrah
+C2725,Krishna Gupta,New,South,Kerala,Kochi
+C2625,Kiara Naidu,New,West,Gujarat,Ahmedabad
+C2950,Rohan Pillai,New,North,Haryana,Gurugram
+C2274,Vivaan Patel,Returning,North,Delhi,New Delhi
+C2145,Rahul Iyer,New,North,Punjab,Ludhiana
+C2830,Pooja Agarwal,New,North,Uttar Pradesh,Kanpur
+C2511,Saanvi Mishra,Returning,South,Andhra Pradesh,Guntur
+C3352,Ramesh Patel,New,West,Maharashtra,Pune
+C2980,Arjun Sharma,New,East,Bihar,Patna
+C2805,Sai Nair,New,South,Kerala,Thiruvananthapuram
+C2406,Riya Menon,Returning,South,Telangana,Hyderabad
+C2324,Saanvi Bose,Returning,West,Maharashtra,Nagpur
+C2429,Rohan Rao,Returning,West,Gujarat,Ahmedabad
+C2051,Ishaan Joshi,New,East,Odisha,Bhubaneswar
+C2243,Ira Rao,Returning,East,West Bengal,Kolkata
+C3287,Rohan Singh,Returning,South,Tamil Nadu,Chennai
+C2286,Saanvi Patel,Returning,East,Bihar,Patna
+C2675,Saanvi Joshi,New,East,Bihar,Patna
+C2815,Ananya Chatterjee,New,North,Haryana,Gurugram
+C2224,Ananya Rao,Returning,North,Haryana,Gurugram
+C3261,Vihaan Singh,Returning,North,Uttar Pradesh,Lucknow
+C2080,Divya Naidu,New,South,Andhra Pradesh,Visakhapatnam
+C3236,Aadhya Gupta,Returning,West,Rajasthan,Udaipur
+C2916,Aarav Patel,Returning,West,Rajasthan,Jaipur
+C3180,Aarav Verma,Returning,North,Delhi,New Delhi
+C2924,Priya Nair,New,South,Telangana,Hyderabad
+C2750,Kiara Iyer,Returning,North,Haryana,Faridabad
+C2295,Divya Mishra,Returning,North,Haryana,Faridabad
+C2191,Sneha Choudhary,New,South,Tamil Nadu,Chennai
+C2615,Riya Naidu,New,North,Delhi,New Delhi
+C2855,Rahul Agarwal,New,South,Tamil Nadu,Coimbatore
+C3389,Krishna Reddy,New,North,Delhi,New Delhi
+C3303,Vivaan Nair,New,East,Bihar,Patna
+C2915,Aadhya Reddy,Returning,North,Haryana,Gurugram
+C2841,Ananya Das,Returning,East,West Bengal,Kolkata
+C2019,Sai Choudhary,Returning,West,Maharashtra,Mumbai
+C3116,Karthik Mishra,Returning,East,Odisha,Bhubaneswar
+C2955,Pooja Sharma,New,South,Tamil Nadu,Coimbatore
+C2281,Navya Pillai,New,South,Telangana,Hyderabad
+C2825,Krishna Singh,Returning,North,Punjab,Ludhiana
+C2142,Rahul Bose,New,North,Uttar Pradesh,Kanpur
+C2821,Neha Agarwal,Returning,South,Andhra Pradesh,Guntur
+C3080,Reyansh Rao,New,South,Andhra Pradesh,Visakhapatnam
+C2214,Aditya Gupta,New,North,Haryana,Faridabad
+C2714,Arjun Joshi,Returning,South,Kerala,Kochi
+C3356,Aarav Naidu,Returning,South,Karnataka,Bengaluru
+C2012,Rahul Verma,Returning,North,Haryana,Faridabad
+C3098,Reyansh Nair,Returning,East,Odisha,Bhubaneswar
+C2369,Arjun Sharma,New,West,Maharashtra,Mumbai
+C2758,Ira Chatterjee,Returning,East,Bihar,Patna
+C2601,Ramesh Singh,Returning,North,Haryana,Faridabad
+C2493,Saanvi Joshi,Returning,West,Maharashtra,Mumbai
+C3300,Vivaan Pillai,New,South,Kerala,Thiruvananthapuram
+C3195,Ira Verma,Returning,North,Punjab,Ludhiana
+C3306,Aditya Naidu,New,North,Delhi,New Delhi
+C2428,Riya Menon,New,North,Haryana,Faridabad
+C2431,Karthik Choudhary,Returning,South,Telangana,Warangal
+C2225,Reyansh Patel,Returning,North,Haryana,Faridabad
+C2781,Riya Gupta,Returning,North,Uttar Pradesh,Noida
+C2007,Rahul Sharma,New,East,West Bengal,Kolkata
+C3291,Anika Kumar,Returning,North,Haryana,Gurugram
+C2256,Kiara Rao,Returning,West,Rajasthan,Udaipur
+C2032,Aditya Verma,Returning,East,Odisha,Bhubaneswar
+C2688,Neha Patel,New,North,Haryana,Faridabad
+C2930,Saanvi Choudhary,New,West,Gujarat,Surat
+C2336,Anika Joshi,Returning,East,Bihar,Patna
+C3327,Sai Singh,Returning,North,Delhi,New Delhi
+C3000,Aditya Iyer,Returning,East,West Bengal,Howrah
+C2341,Suresh Agarwal,Returning,West,Maharashtra,Mumbai
+C2137,Pooja Kumar,Returning,North,Delhi,New Delhi
+C3262,Reyansh Rao,New,East,Bihar,Patna
+C3345,Sai Iyer,New,South,Karnataka,Mysuru
+C2959,Ananya Pillai,New,South,Kerala,Kochi
+C2752,Sai Agarwal,New,North,Punjab,Ludhiana
+C3152,Ramesh Verma,New,East,West Bengal,Howrah
+C2420,Sneha Nair,Returning,East,West Bengal,Howrah
+C3231,Myra Mishra,New,South,Telangana,Warangal
+C3077,Vihaan Verma,Returning,West,Gujarat,Surat
+C2998,Sneha Patel,New,West,Rajasthan,Udaipur
+C2513,Diya Reddy,Returning,West,Maharashtra,Mumbai
+C2529,Ishaan Reddy,New,North,Haryana,Faridabad
+C2929,Arjun Rao,New,North,Uttar Pradesh,Kanpur
+C2881,Divya Gupta,Returning,South,Kerala,Kochi
+C3156,Saanvi Menon,Returning,North,Haryana,Gurugram
+C2426,Aadhya Sharma,New,West,Rajasthan,Jaipur
+C2986,Pooja Singh,New,South,Telangana,Hyderabad
+C2664,Aarav Naidu,Returning,East,West Bengal,Howrah
+C2316,Krishna Das,Returning,North,Punjab,Amritsar
+C3347,Suresh Agarwal,Returning,West,Rajasthan,Jaipur
+C2399,Arjun Mishra,Returning,South,Karnataka,Bengaluru
+C2650,Aadhya Mishra,New,West,Rajasthan,Jaipur
+C2291,Diya Naidu,Returning,North,Delhi,New Delhi
+C2196,Vihaan Kumar,New,East,Odisha,Bhubaneswar
+C2722,Rahul Joshi,New,West,Maharashtra,Nagpur
+C2727,Navya Pillai,New,West,Gujarat,Ahmedabad
+C2963,Diya Iyer,Returning,South,Kerala,Kochi
+C2262,Sneha Singh,New,North,Uttar Pradesh,Lucknow
+C3364,Ramesh Sharma,New,East,Odisha,Bhubaneswar
+C3213,Priya Gupta,Returning,West,Rajasthan,Udaipur
+C2768,Riya Gupta,Returning,North,Haryana,Gurugram
+C2538,Diya Joshi,Returning,East,West Bengal,Kolkata
+C2344,Neha Singh,Returning,North,Uttar Pradesh,Noida
+C2338,Rahul Kumar,Returning,North,Haryana,Faridabad
+C3059,Priya Reddy,Returning,East,Odisha,Bhubaneswar
+C2981,Aarav Gupta,New,North,Delhi,New Delhi
+C3273,Ishaan Menon,New,West,Maharashtra,Pune
+C2896,Myra Nair,Returning,North,Uttar Pradesh,Kanpur
+C2754,Karthik Verma,New,East,West Bengal,Kolkata
+C2964,Ramesh Bose,New,North,Punjab,Ludhiana
+C2081,Riya Mishra,Returning,North,Delhi,New Delhi
+C3046,Aditya Choudhary,New,North,Haryana,Faridabad
+C2944,Rahul Menon,New,North,Delhi,New Delhi
+C2193,Riya Sharma,Returning,East,Bihar,Patna
+C3003,Pooja Gupta,New,West,Maharashtra,Pune
+C3267,Myra Sharma,Returning,North,Delhi,New Delhi
+C2108,Navya Verma,New,East,Odisha,Bhubaneswar
+C3206,Diya Pillai,New,South,Kerala,Kochi
+C3398,Ramesh Bose,Returning,South,Tamil Nadu,Chennai
+C3274,Kiara Nair,Returning,South,Tamil Nadu,Coimbatore
+C2201,Vihaan Pillai,New,West,Maharashtra,Nagpur
+C3132,Krishna Choudhary,New,West,Rajasthan,Udaipur
+C3358,Arjun Naidu,Returning,East,Bihar,Patna
+C2518,Rahul Nair,New,South,Telangana,Warangal
+C2954,Vihaan Sharma,New,North,Haryana,Gurugram
+C2148,Krishna Patel,Returning,South,Tamil Nadu,Chennai
+C3214,Ishaan Das,New,South,Andhra Pradesh,Visakhapatnam
+C2764,Vihaan Rao,New,North,Delhi,New Delhi
+C2809,Diya Singh,New,South,Karnataka,Mysuru
+C2743,Diya Naidu,Returning,West,Gujarat,Ahmedabad
+C2701,Neha Agarwal,Returning,South,Tamil Nadu,Coimbatore
+C2156,Kiara Nair,Returning,East,West Bengal,Howrah
+C2813,Rahul Naidu,Returning,West,Rajasthan,Udaipur
+C2556,Pooja Iyer,Returning,East,West Bengal,Howrah
+C3093,Myra Kumar,Returning,South,Telangana,Warangal
+C2232,Vihaan Sharma,Returning,North,Uttar Pradesh,Noida
+C3068,Rohan Sharma,Returning,West,Maharashtra,Pune
+C3278,Rohan Choudhary,Returning,East,Bihar,Patna
+C2127,Sai Bose,New,South,Kerala,Kochi
+C2668,Sai Nair,New,West,Rajasthan,Udaipur
+C2587,Saanvi Nair,Returning,East,West Bengal,Howrah
+C2522,Karthik Agarwal,New,West,Rajasthan,Udaipur
+C3263,Reyansh Das,Returning,East,Odisha,Bhubaneswar
+C3221,Ramesh Reddy,Returning,West,Maharashtra,Pune
+C2339,Rahul Rao,New,West,Rajasthan,Jaipur
+C2938,Anika Sharma,Returning,West,Maharashtra,Pune
+C2031,Diya Gupta,Returning,South,Tamil Nadu,Coimbatore
+C2528,Myra Mishra,Returning,West,Maharashtra,Nagpur
+C2628,Anika Patel,New,North,Delhi,New Delhi
+C3289,Diya Das,Returning,South,Telangana,Hyderabad
+C2071,Krishna Reddy,New,West,Rajasthan,Jaipur
+C2275,Ira Mishra,Returning,North,Punjab,Amritsar
+C2913,Diya Iyer,Returning,South,Andhra Pradesh,Vijayawada
+C3362,Suresh Nair,Returning,East,Bihar,Patna
+C2523,Vivaan Patel,New,South,Kerala,Thiruvananthapuram
+C2000,Priya Rao,Returning,South,Andhra Pradesh,Guntur
+C2657,Ramesh Verma,New,South,Andhra Pradesh,Vijayawada
+C3357,Pooja Pillai,Returning,South,Kerala,Thiruvananthapuram
+C2086,Aditya Pillai,New,North,Punjab,Amritsar
+C2226,Ishaan Bose,New,East,West Bengal,Howrah
+C2376,Divya Joshi,Returning,South,Kerala,Thiruvananthapuram
+C3312,Navya Sharma,Returning,South,Telangana,Warangal
+C3170,Aadhya Verma,New,East,Odisha,Bhubaneswar
+C2450,Kiara Bose,New,North,Delhi,New Delhi
+C3228,Rahul Bose,Returning,North,Punjab,Amritsar
+C2289,Rohan Kumar,New,East,Odisha,Bhubaneswar
+C2640,Rohan Verma,Returning,South,Kerala,Kochi
+C2886,Sai Chatterjee,New,South,Tamil Nadu,Chennai
+C2247,Pooja Chatterjee,New,West,Rajasthan,Udaipur
+C2260,Ira Singh,Returning,South,Andhra Pradesh,Visakhapatnam
+C2384,Kiara Joshi,Returning,North,Uttar Pradesh,Noida
+C2971,Riya Choudhary,New,South,Telangana,Hyderabad
+C2576,Neha Chatterjee,Returning,North,Haryana,Faridabad
+C3076,Neha Kumar,Returning,South,Kerala,Kochi
+C2807,Sai Pillai,Returning,South,Kerala,Thiruvananthapuram
+C2515,Arjun Verma,Returning,West,Maharashtra,Nagpur
+C3196,Priya Sharma,Returning,South,Andhra Pradesh,Guntur
+C2179,Riya Bose,New,North,Punjab,Ludhiana
+C2902,Suresh Reddy,New,East,West Bengal,Howrah
+C3036,Pooja Choudhary,New,North,Uttar Pradesh,Kanpur
+C2626,Aadhya Patel,New,West,Gujarat,Surat
+C2138,Reyansh Pillai,Returning,North,Punjab,Amritsar
+C2418,Vivaan Gupta,New,West,Gujarat,Ahmedabad
+C3019,Ira Chatterjee,Returning,South,Karnataka,Mysuru
+C3148,Rohan Rao,Returning,West,Rajasthan,Jaipur
+C3329,Aadhya Menon,Returning,West,Rajasthan,Udaipur
+C3207,Vivaan Agarwal,Returning,West,Rajasthan,Jaipur
+C2837,Sneha Bose,New,North,Haryana,Gurugram
+C2090,Manoj Reddy,New,South,Andhra Pradesh,Vijayawada
+C2457,Diya Choudhary,Returning,East,Bihar,Patna
+C3162,Divya Singh,Returning,North,Haryana,Gurugram
+C3296,Sneha Bose,Returning,North,Delhi,New Delhi
+C2848,Navya Iyer,New,West,Maharashtra,Nagpur
+C3103,Vihaan Pillai,Returning,South,Tamil Nadu,Chennai
+C3246,Vihaan Mishra,Returning,North,Haryana,Gurugram
+C2806,Ishaan Mishra,Returning,South,Tamil Nadu,Chennai
+C3313,Kiara Gupta,Returning,East,Bihar,Patna
+C3151,Reyansh Nair,Returning,North,Delhi,New Delhi
+C2176,Neha Menon,Returning,North,Haryana,Gurugram
+C2395,Neha Rao,New,West,Gujarat,Surat
+C3166,Riya Kumar,Returning,West,Rajasthan,Jaipur
+C3275,Ira Joshi,Returning,South,Kerala,Thiruvananthapuram
+C2143,Ananya Das,New,West,Rajasthan,Udaipur
+C2282,Karthik Rao,Returning,West,Rajasthan,Jaipur
+C3330,Aadhya Naidu,Returning,South,Andhra Pradesh,Vijayawada
+C3131,Priya Rao,New,North,Punjab,Ludhiana
+C2466,Rohan Agarwal,New,West,Gujarat,Surat
+C2721,Vivaan Choudhary,Returning,North,Punjab,Amritsar
+C2238,Aditya Gupta,Returning,South,Telangana,Warangal
+C2380,Ananya Chatterjee,Returning,South,Tamil Nadu,Chennai
+C2853,Aarav Patel,Returning,South,Karnataka,Mysuru
+C3119,Ishaan Pillai,Returning,North,Uttar Pradesh,Kanpur
+C2948,Anika Patel,New,East,West Bengal,Kolkata
+C3102,Manoj Sharma,New,East,West Bengal,Howrah
+C3101,Suresh Singh,New,North,Delhi,New Delhi
+C2123,Neha Patel,New,West,Gujarat,Surat
+C2239,Ira Chatterjee,Returning,East,West Bengal,Kolkata
+C3252,Karthik Verma,New,East,Odisha,Bhubaneswar
+C3040,Ira Gupta,Returning,South,Andhra Pradesh,Guntur
+C2469,Aarav Choudhary,New,South,Kerala,Kochi
+C2716,Ira Naidu,Returning,South,Karnataka,Mysuru
+C2616,Pooja Bose,Returning,South,Kerala,Thiruvananthapuram
+C2045,Ira Naidu,Returning,West,Rajasthan,Jaipur
+C3241,Ananya Singh,Returning,South,Andhra Pradesh,Guntur
+C2857,Ishaan Mishra,Returning,North,Delhi,New Delhi
+C2284,Anika Singh,Returning,West,Gujarat,Surat
+C2101,Pooja Naidu,New,South,Karnataka,Mysuru
+C2595,Myra Kumar,New,West,Rajasthan,Jaipur
+C2561,Aditya Kumar,Returning,West,Gujarat,Surat
+C2373,Myra Das,Returning,East,West Bengal,Howrah
+C2458,Saanvi Pillai,Returning,East,West Bengal,Howrah
+C2835,Vihaan Singh,New,South,Karnataka,Bengaluru

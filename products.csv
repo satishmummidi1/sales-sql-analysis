@@ -1,0 +1,138 @@
+product_id,product_name,category,sub_category,unit_price
+P1013,Headphones Item 4,Electronics,Headphones,4068
+P1099,Fragrances Item 3,Beauty & Personal Care,Fragrances,773
+P1040,Footwear Item 4,Fashion,Footwear,3836
+P1002,Smartphones Item 3,Electronics,Smartphones,57601
+P1075,Small Appliances Item 6,Home & Kitchen,Small Appliances,5888
+P1102,Fragrances Item 6,Beauty & Personal Care,Fragrances,315
+P1039,Footwear Item 3,Fashion,Footwear,1354
+P1097,Fragrances Item 1,Beauty & Personal Care,Fragrances,1724
+P1092,Haircare Item 6,Beauty & Personal Care,Haircare,523
+P1038,Footwear Item 2,Fashion,Footwear,4387
+P1100,Fragrances Item 4,Beauty & Personal Care,Fragrances,2272
+P1124,Fiction Item 3,Books & Stationery,Fiction,944
+P1084,Skincare Item 4,Beauty & Personal Care,Skincare,834
+P1096,Makeup Item 4,Beauty & Personal Care,Makeup,834
+P1014,Headphones Item 5,Electronics,Headphones,14166
+P1126,Fiction Item 5,Books & Stationery,Fiction,428
+P1001,Smartphones Item 2,Electronics,Smartphones,18350
+P1121,Outdoor Gear Item 7,Sports & Fitness,Outdoor Gear,8695
+P1036,Women's Clothing Item 4,Fashion,Women's Clothing,3583
+P1020,Smartwatches Item 5,Electronics,Smartwatches,17698
+P1082,Skincare Item 2,Beauty & Personal Care,Skincare,1044
+P1132,Non-Fiction Item 6,Books & Stationery,Non-Fiction,1146
+P1033,Women's Clothing Item 1,Fashion,Women's Clothing,4043
+P1114,Sportswear Item 4,Sports & Fitness,Sportswear,2476
+P1064,Furniture Item 4,Home & Kitchen,Furniture,1151
+P1049,Bags Item 1,Fashion,Bags,3350
+P1068,Home Decor Item 3,Home & Kitchen,Home Decor,1125
+P1027,Men's Clothing Item 1,Fashion,Men's Clothing,1166
+P1004,Smartphones Item 5,Electronics,Smartphones,1689
+P1135,Office Supplies Item 3,Books & Stationery,Office Supplies,519
+P1057,Cookware Item 2,Home & Kitchen,Cookware,3972
+P1070,Small Appliances Item 1,Home & Kitchen,Small Appliances,4379
+P1081,Skincare Item 1,Beauty & Personal Care,Skincare,322
+P1054,Bags Item 6,Fashion,Bags,1035
+P1085,Skincare Item 5,Beauty & Personal Care,Skincare,2961
+P1066,Home Decor Item 1,Home & Kitchen,Home Decor,12461
+P1063,Furniture Item 3,Home & Kitchen,Furniture,3139
+P1060,Cookware Item 5,Home & Kitchen,Cookware,13596
+P1067,Home Decor Item 2,Home & Kitchen,Home Decor,7048
+P1052,Bags Item 4,Fashion,Bags,2115
+P1107,Fitness Equipment Item 4,Sports & Fitness,Fitness Equipment,10661
+P1029,Men's Clothing Item 3,Fashion,Men's Clothing,3797
+P1058,Cookware Item 3,Home & Kitchen,Cookware,880
+P1055,Bags Item 7,Fashion,Bags,4075
+P1051,Bags Item 3,Fashion,Bags,4136
+P1122,Fiction Item 1,Books & Stationery,Fiction,425
+P1089,Haircare Item 3,Beauty & Personal Care,Haircare,190
+P1091,Haircare Item 5,Beauty & Personal Care,Haircare,1988
+P1005,Smartphones Item 6,Electronics,Smartphones,5056
+P1088,Haircare Item 2,Beauty & Personal Care,Haircare,2873
+P1095,Makeup Item 3,Beauty & Personal Care,Makeup,2874
+P1093,Makeup Item 1,Beauty & Personal Care,Makeup,2992
+P1098,Fragrances Item 2,Beauty & Personal Care,Fragrances,2134
+P1072,Small Appliances Item 3,Home & Kitchen,Small Appliances,14697
+P1079,Bedding Item 4,Home & Kitchen,Bedding,1665
+P1047,Watches Item 4,Fashion,Watches,554
+P1031,Men's Clothing Item 5,Fashion,Men's Clothing,3376
+P1134,Office Supplies Item 2,Books & Stationery,Office Supplies,678
+P1071,Small Appliances Item 2,Home & Kitchen,Small Appliances,3740
+P1113,Sportswear Item 3,Sports & Fitness,Sportswear,7006
+P1042,Footwear Item 6,Fashion,Footwear,3520
+P1078,Bedding Item 3,Home & Kitchen,Bedding,9709
+P1028,Men's Clothing Item 2,Fashion,Men's Clothing,2330
+P1030,Men's Clothing Item 4,Fashion,Men's Clothing,1769
+P1024,Cameras Item 2,Electronics,Cameras,54233
+P1103,Fragrances Item 7,Beauty & Personal Care,Fragrances,2278
+P1112,Sportswear Item 2,Sports & Fitness,Sportswear,8650
+P1043,Footwear Item 7,Fashion,Footwear,2965
+P1133,Office Supplies Item 1,Books & Stationery,Office Supplies,920
+P1012,Headphones Item 3,Electronics,Headphones,10071
+P1065,Furniture Item 5,Home & Kitchen,Furniture,5352
+P1037,Footwear Item 1,Fashion,Footwear,4177
+P1009,Laptops Item 4,Electronics,Laptops,7175
+P1069,Home Decor Item 4,Home & Kitchen,Home Decor,11840
+P1086,Skincare Item 6,Beauty & Personal Care,Skincare,1546
+P1016,Smartwatches Item 1,Electronics,Smartwatches,12465
+P1130,Non-Fiction Item 4,Books & Stationery,Non-Fiction,177
+P1032,Men's Clothing Item 6,Fashion,Men's Clothing,4461
+P1034,Women's Clothing Item 2,Fashion,Women's Clothing,4490
+P1109,Fitness Equipment Item 6,Sports & Fitness,Fitness Equipment,10445
+P1041,Footwear Item 5,Fashion,Footwear,1359
+P1073,Small Appliances Item 4,Home & Kitchen,Small Appliances,7700
+P1094,Makeup Item 2,Beauty & Personal Care,Makeup,667
+P1115,Outdoor Gear Item 1,Sports & Fitness,Outdoor Gear,10295
+P1023,Cameras Item 1,Electronics,Cameras,55065
+P1118,Outdoor Gear Item 4,Sports & Fitness,Outdoor Gear,11401
+P1104,Fitness Equipment Item 1,Sports & Fitness,Fitness Equipment,11723
+P1116,Outdoor Gear Item 2,Sports & Fitness,Outdoor Gear,8443
+P1010,Headphones Item 1,Electronics,Headphones,30627
+P1011,Headphones Item 2,Electronics,Headphones,25800
+P1048,Watches Item 5,Fashion,Watches,3206
+P1044,Watches Item 1,Fashion,Watches,1006
+P1077,Bedding Item 2,Home & Kitchen,Bedding,2839
+P1056,Cookware Item 1,Home & Kitchen,Cookware,7860
+P1087,Haircare Item 1,Beauty & Personal Care,Haircare,2981
+P1123,Fiction Item 2,Books & Stationery,Fiction,239
+P1080,Bedding Item 5,Home & Kitchen,Bedding,10319
+P1106,Fitness Equipment Item 3,Sports & Fitness,Fitness Equipment,11639
+P1000,Smartphones Item 1,Electronics,Smartphones,17295
+P1015,Headphones Item 6,Electronics,Headphones,14567
+P1018,Smartwatches Item 3,Electronics,Smartwatches,23018
+P1129,Non-Fiction Item 3,Books & Stationery,Non-Fiction,972
+P1026,Cameras Item 4,Electronics,Cameras,55901
+P1090,Haircare Item 4,Beauty & Personal Care,Haircare,2949
+P1136,Office Supplies Item 4,Books & Stationery,Office Supplies,295
+P1120,Outdoor Gear Item 6,Sports & Fitness,Outdoor Gear,11287
+P1061,Furniture Item 1,Home & Kitchen,Furniture,6784
+P1050,Bags Item 2,Fashion,Bags,3101
+P1025,Cameras Item 3,Electronics,Cameras,28236
+P1105,Fitness Equipment Item 2,Sports & Fitness,Fitness Equipment,6754
+P1019,Smartwatches Item 4,Electronics,Smartwatches,23903
+P1108,Fitness Equipment Item 5,Sports & Fitness,Fitness Equipment,7481
+P1007,Laptops Item 2,Electronics,Laptops,56887
+P1003,Smartphones Item 4,Electronics,Smartphones,7896
+P1074,Small Appliances Item 5,Home & Kitchen,Small Appliances,5786
+P1101,Fragrances Item 5,Beauty & Personal Care,Fragrances,2995
+P1053,Bags Item 5,Fashion,Bags,3524
+P1046,Watches Item 3,Fashion,Watches,3133
+P1119,Outdoor Gear Item 5,Sports & Fitness,Outdoor Gear,4235
+P1117,Outdoor Gear Item 3,Sports & Fitness,Outdoor Gear,5901
+P1045,Watches Item 2,Fashion,Watches,1584
+P1022,Smartwatches Item 7,Electronics,Smartwatches,2806
+P1021,Smartwatches Item 6,Electronics,Smartwatches,50580
+P1035,Women's Clothing Item 3,Fashion,Women's Clothing,3591
+P1083,Skincare Item 3,Beauty & Personal Care,Skincare,1681
+P1111,Sportswear Item 1,Sports & Fitness,Sportswear,1776
+P1131,Non-Fiction Item 5,Books & Stationery,Non-Fiction,501
+P1110,Fitness Equipment Item 7,Sports & Fitness,Fitness Equipment,6993
+P1125,Fiction Item 4,Books & Stationery,Fiction,360
+P1128,Non-Fiction Item 2,Books & Stationery,Non-Fiction,612
+P1127,Non-Fiction Item 1,Books & Stationery,Non-Fiction,417
+P1062,Furniture Item 2,Home & Kitchen,Furniture,11743
+P1059,Cookware Item 4,Home & Kitchen,Cookware,3806
+P1008,Laptops Item 3,Electronics,Laptops,3085
+P1076,Bedding Item 1,Home & Kitchen,Bedding,6841
+P1006,Laptops Item 1,Electronics,Laptops,44823
+P1017,Smartwatches Item 2,Electronics,Smartwatches,58037
